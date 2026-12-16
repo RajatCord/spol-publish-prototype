@@ -85,6 +85,21 @@ Publish starts where SPOL's existing accreditation workflow ends. The prototype 
 6. **Watch progress** (V5): the dashboard, All Accreditation by standard or by role, and the filters "pending my approval" and "assigned to me". Due dates are shown, never enforced, and nothing sends reminders on its own.
 7. **Publish** reads each selected standard's approval status. Spelling, links, attachments and the other readiness checks run only in Publish.
 
+### Redesigned: the standards board is the hub (B0–B3)
+
+The redesign keeps every SPOL rule above and changes how people see and move the work. All Accreditation opens on a board of every standard in the cycle. Its columns are the source's approval stages: Writing, Submitted (awaiting the unit manager), each later stage, and Approved. Its lanes are the sections, or the planning units, or none. A card moves one column only when the person whose turn it is acts.
+
+| Need | SPOL today | On the board |
+| --- | --- | --- |
+| See where every standard is | A list by standard or by role, and dashboard tiles | One board: columns are the stages, lanes are sections or planning units, each lane with its approved count and past-due count |
+| Find the bottleneck | A dashboard status by section and a past-due export; no view by approval stage, and due dates are only displayed | Column health: how many wait, the oldest wait in days, how many are past due. The column with the most days past due gets a banner with a one-click reminder (one email to that unit, now); a card shows its own days in the column |
+| Know what is mine to do | Filters "assigned to me" and "pending approval" | "Mine", "Waiting on me" (only cards the person can act on) and a "Your turn" mark on cards |
+| Spot problems before Publish | The readiness checks run only in Publish | Signals on each card: missing documents and open comments (the free readiness rules, run early), plus no response yet, no compliance judgment and returned after a rejection (from the standard and its approval record) |
+| Approve or reject | Open the standard, then its approval panel | A drawer on the board: where it is, the stage chain, the signals, a note, and Submit, Approve or Reject for the person whose turn it is, with Undo for the last action. Approve moves the card one stage; Reject moves it back one stage (from stage 2 that is Writing) |
+| Assign work | Per standard on its Planning units tab, or a bulk assignment run by support | Assign in bulk: tick cards, set the writing unit and the stage 1 due date; assignment never changes an approval |
+
+Cards cannot be dragged: a drag would skip SPOL's rule that only the stage's unit acts, one stage at a time. Lanes by planning unit use each standard's primary writing unit. Signals are new and free; they are hints, and the readiness check in Publish stays the record. SPOL's exceptions are unchanged: the action repeats when one person manages consecutive stages, and a single-unit stage can be approved without a separate submit.
+
 #### How SPOL's approval records read in Publish
 
 | SPOL today (latest approval row) | Shown in Publish |
@@ -524,6 +539,7 @@ Westmoor University; source SACSCOC-2018; template "Compliance Certification"; c
 
 | Date | Change |
 | --- | --- |
+| 16 Dec 2026 | Redesigned accreditation workflow: the standards board with swimlanes (boards B0–B3) as the hub, with column health, readiness signals on cards, acting from a drawer and bulk assignment, on top of SPOL's unchanged approval rules. |
 | 16 Dec 2026 | Aligned with SPOL's existing accreditation workflow, read from the v6 code and database: work assigned to planning units, the source's ordered approval stages (stage 1 approved by its unit manager; reject goes back one stage), send back as one stage back, check-out and versions, the three text slots, typed signer names, open comments only. New section Before Publish with boards V1–V5; status and send-back mapping tables; changed after approval as a final blocker. |
 | 26 Oct 2026 | Free and AI made mutually distinct: one owner per question; free categories Attachments and links and Open items (no name shared with an AI area); the AI review score built only from AI findings and never added to the readiness score; neither score decides publishing. |
 | 23 Oct 2026 | Readiness score rebuilt: the thirteen free checks grouped into six weighted categories (Attachments and links 25, Completeness 20, Open items 15, Language 10, Print and export 15, Accessibility 15), each category averaged over the standards it applies to and capped at its weight; approvals shown beside the score, not in it. Demo score 89. |
