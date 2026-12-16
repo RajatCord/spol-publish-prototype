@@ -18,7 +18,7 @@ It is given your response to a single standard, the standard's wording, SPOL's r
 
 It suggests. People decide.
 
-No finding changes a word of your report, a judgment, or an approval. You accept a finding and send it to the writer, or you ignore it with a reason. Both are recorded.
+No finding changes a word of your report, a judgment, or an approval. You accept a finding and send the standard back one approval stage with it, or you ignore it with a reason. Both are recorded.
 
 Every finding points at the text.
 
@@ -97,7 +97,7 @@ is the average over the standards that were checked. Contradictions are listed s
 ## What you do with a finding
 
 - **Read it in place.** Open the standard from Readiness: the response as it will print, with each finding marked in the text, the evidence, and the comment thread.
-- **Accept and send back.** The finding becomes a comment on the standard, in the writer's words-to-fix form, and the standard goes back to the person who holds it through the normal approval chain. For a contradiction you choose which of the two standards goes back.
+- **Accept and send back.** The finding becomes a comment on the standard, in the writer's words-to-fix form, and the standard goes back one stage in its approval chain. For a contradiction you choose which of the two standards goes back.
 - **Ignore with a reason.** Not an issue · Already covered elsewhere · Will fix after this draft · Accepted risk. The finding closes; "Will fix after this draft" reopens on the next draft. You can reopen at any time.
 - **Add your own comments.** Select a passage and comment on it, add an overall comment, and send them together with the findings, or post them to the standard's thread without reopening its approval.
 - **Nothing happens on its own.** A finding that no one touches stays open and changes nothing. The report publishes as an internal draft regardless; a final needs every standard approved by people, not by the AI.
@@ -185,7 +185,7 @@ Every run writes an audit entry: who started it, on which draft, which model and
 ## Questions people ask
 
 **Can I send every finding back at once?**  
-Yes. "Send all back" on the Readiness step sends each standard that carries findings to the person who holds it, with one comment per standard: the rule findings and, if you unlocked AI readiness, its open recommendations marked as suggestions with the suggested fix. You see the full list and who receives what before anything is sent, and each send is in the audit trail.
+Yes. "Send all back" on the Readiness step sends each standard that carries findings back one approval stage, with one comment per standard: the rule findings and, if you unlocked AI readiness, its open recommendations marked as suggestions with the suggested fix. You see the full list and who receives what before anything is sent, and each send is in the audit trail.
 
 **Does AI readiness check spelling, links or layout?**  
 No. Those are the free readiness checks, which every report gets: attachments and links, completeness, open items, language, print and export, accessibility. AI readiness only answers questions that need reading: whether a response makes its case, whether its claims are backed, whether standards agree, whether a passage will be misread. The two never overlap, and their scores are never added together.
@@ -194,10 +194,10 @@ No. Those are the free readiness checks, which every report gets: attachments an
 No. Spelling, grammar, punctuation and style are checked by WProofreader, a proofreading tool SPOL licenses, using SPOL's accreditation dictionary and your institution's own words. It runs as you type and again at readiness, costs no credits, and is never counted in the AI review score. WProofreader's own AI writing assistant is switched off.
 
 **Does the AI approve or reject my standards?**  
-No. Approval is the chain's: writer, reader, editor. The AI only adds findings you can accept or ignore.
+No. Approval is the chain's: the source's approval stages, each approved by its planning unit's manager. The AI only adds findings you can accept or ignore.
 
 **Can a writer see it?**  
-Writers see the findings and the score. Only coordinators and editors can start a run, see credits, or send a standard back.
+Only people who can open Publish (coordinators and editors) see it; writers see the findings that are sent back to them as comments. Only coordinators and editors can start a run, see credits, or send a standard back.
 
 **If I ignore a finding, does it come back?**  
 Not unless you chose "Will fix after this draft", which reopens it on the next draft, or you reopen it yourself. The same finding is recognised across runs and drafts, so your decision carries.

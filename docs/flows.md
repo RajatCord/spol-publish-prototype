@@ -48,7 +48,7 @@ Readiness score 64 (rules, free): internal draft ready, final not yet. Findings 
 
 ![Cover and signers](shots/S3.png)
 
-Institution from the profile, preparer and signers by role, submit date, logo and cover letter; live cover preview.
+Institution and signer names kept with the publication (filled from the last one), preparer, submit date, logo and cover letter; live cover preview.
 
 →
 
@@ -76,7 +76,7 @@ Flow 2 · a branch from Step 2
 
 ## Send a standard back
 
-A standard is not good enough. It goes back to the person who holds it, with the findings as a comment, through the approval chain. Nothing is fixed inside Publish.
+A standard is not good enough. It goes back one approval stage, as a Reject in All Accreditation does, with the findings as a comment. Nothing is fixed inside Publish.
 
 **1**Step 2
 
@@ -106,13 +106,13 @@ Send back with 3 comments compiles the overall comment, each lettered comment wi
 
 ![Send back dialog](shots/S2b.png)
 
-Choose the writer, the reader who holds it or the editor; one line says what each does to the review. The comment is prefilled with the findings. Optionally leave 4.2 out of this draft until it returns.
+The dialog shows where it goes: now at stage n, back to stage n−1 and its planning unit; there is no choice of person. The comment is prefilled with the findings. Optionally leave 4.2 out of this draft until it returns.
 
 **3b**Send all back
 
 ![Send all standards with findings back](shots/S2i.png)
 
-"Send all back…" beside the standards list opens one dialog: every standard with findings, who holds it, what its comment will contain (rule findings and, when AI readiness is unlocked, the open AI recommendations with their suggested fixes), whether it keeps printing or is left out, and an optional line added to every comment.
+"Send all back…" beside the standards list opens one dialog: every standard with findings, the stage it goes back to, what its comment will contain (rule findings and, when AI readiness is unlocked, the open AI recommendations with their suggested fixes), whether it keeps printing or is left out, and an optional line added to every comment.
 
 **3c**After send all
 
@@ -158,7 +158,7 @@ AI score 58, five bars, and concrete findings. Open one: where it is, the passag
 
 ![Send back dialog](shots/S2b.png)
 
-**Accept and send back:** the finding goes to the person who holds the standard as a comment, exactly like a rule finding.
+**Accept and send back:** the standard goes back one approval stage with the finding as a comment, exactly like a rule finding.
 
 or
 
@@ -325,7 +325,7 @@ What's next shows "Final for submission · Blocked" with the reason until the ap
 
 ### Quality
 
-- Every selected standard can be opened from Readiness, approved or not: read it, comment on it, or send it back. Content problems leave Publish through Send back, to the writer, reader or editor, with the findings as a comment.
+- Every selected standard can be opened from Readiness, approved or not: read it, comment on it, or send it back. Content problems leave Publish through Send back, one approval stage back, with the findings as a comment.
 - Formatting is fixed in Preview, by the publisher, in one pass.
 
 ### Accessibility

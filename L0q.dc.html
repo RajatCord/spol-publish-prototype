@@ -103,7 +103,7 @@ button{font-family:inherit;cursor:pointer}
 ::placeholder{color:#5f6b7a;opacity:1}
 .srch{border-color:#8a95a1}.srch:focus-within{outline:2px solid #0b4f9c;outline-offset:2px}
 .cb,.rd{border-color:#6b7784}
-.tgl{background:#fff;border:1.5px solid #6b7784;box-sizing:border-box}.tgl i{background:#6b7784}.tgl[aria-checked="true"]{background:#0b2d4a;border-color:#0b2d4a}.tgl[aria-checked="true"] i{background:#fff}
+.tgl{width:34px;height:20px;flex:0 0 34px;background:#fff;border:1.5px solid #6b7784;box-sizing:border-box;cursor:pointer}.tgl i{top:50%;left:2px;width:13px;height:13px;transform:translateY(-50%);background:#6b7784;transition:left .12s}.tgl[aria-checked="true"]{background:#0b2d4a;border-color:#0b2d4a}.tgl[aria-checked="true"] i{left:16px;background:#fff}
 .segf button[aria-checked="true"]{background:#0b2d4a;color:#fff}
 .rail a[aria-current="page"]{box-shadow:inset 3px 0 0 #fff}
 .btn.p[aria-disabled="true"]{color:#5f6b7a}
@@ -145,7 +145,7 @@ button{font-family:inherit;cursor:pointer}
   <div class="main">
     <header class="hdr">
       <h1>Accreditation</h1>
-      <nav aria-label="Accreditation"><a href="#">Dashboard</a><a href="#">All Accreditation</a><a href="#">Create Cycle</a><a href="L0.dc.html" aria-current="page">Publish</a><a href="#">Document Repository</a></nav>
+      <nav aria-label="Accreditation"><a href="V5.dc.html">Dashboard</a><a href="W0.dc.html">All Accreditation</a><a href="V2.dc.html">Create Cycle</a><a href="L0.dc.html" aria-current="page">Publish</a><a href="#">Document Repository</a></nav>
       <span class="sp"></span>
       <label class="srch hide-sm"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg><input type="search" placeholder="Search" aria-label="Search accreditation"></label>
         <button type="button" class="pill hide-md" aria-label="Cycle 2024–2025, current. Change cycle">2024–2025 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M6 9l6 6 6-6"></path></svg></button>
@@ -153,7 +153,7 @@ button{font-family:inherit;cursor:pointer}
       <button type="button" class="icb" aria-label="Notifications"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8M10 20a2 2 0 0 0 4 0"></path></svg></button>
       <button type="button" class="av" aria-label="Alex Carter, account menu" aria-haspopup="true">AC</button>
     </header>
-    <sc-if value="{{delOpen}}" hint-placeholder-val="{{false}}"><div class="ov"><div class="dlg" role="alertdialog" aria-modal="true" aria-labelledby="ddh" aria-describedby="ddd" style="max-width: 440px;"><div class="dh"><h3 id="ddh" style="margin: 0; font: 600 16px/24px Poppins, sans-serif;">Delete {{delLabel}}?</h3><p id="ddd" class="note" style="margin-top: 4px;">This can't be undone. The deletion is recorded in the audit trail.</p></div><div class="df"><button type="button" class="btn s" autofocus onClick="{{cancelDelete}}">Cancel</button><button type="button" class="btn p" style="background: #a1261a; border-color: #a1261a;" onClick="{{cancelDelete}}">Delete draft</button></div></div></div></sc-if><main id="main" tabindex="-1" class="body"><div class="ph"><div><h2>Publish</h2><p>Start a publication, or pick up a draft where you left off.</p></div></div>
+    <sc-if value="{{delOpen}}" hint-placeholder-val="{{false}}"><div class="ov"><div class="dlg" role="alertdialog" aria-modal="true" aria-labelledby="ddh" aria-describedby="ddd" style="max-width: 440px;"><div class="dh"><h3 id="ddh" style="margin: 0; font: 600 16px/24px Poppins, sans-serif;">Delete {{delLabel}}?</h3><p id="ddd" class="note" style="margin-top: 4px;">This can't be undone. The deletion is recorded in the audit trail.</p></div><div class="df"><button type="button" class="btn s" autofocus onClick="{{cancelDelete}}">Cancel</button><button type="button" class="btn p" style="background: #a1261a; border-color: #a1261a;" onClick="{{cancelDelete}}">Delete draft</button></div></div></div></sc-if><main id="main" tabindex="-1" class="body"><div class="ph"><div><h2>Publish</h2><p>Start a publication, or pick up a draft where you left off. Open to source admins of SACSCOC-2018 (the Office of Institutional Effectiveness managers, here called coordinators) and to people whose permission group has Publish (editors).</p></div></div>
   <section aria-labelledby="newh" class="newpub">
     <h3 id="newh" class="sr">New publication</h3>
     <div><label class="lbl" for="src">Source <span class="req" aria-hidden="true">*</span></label><span class="selw"><select id="src" class="ctl" required aria-required="true"><option>SACSCOC-2018</option><option>ACEN-2023 (Nursing)</option></select><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M6 9l6 6 6-6"></path></svg></span></div>

@@ -26,7 +26,7 @@ Each category answers one question a coordinator asks before publishing, carries
 | --- | --- | --- | --- | --- |
 | **Attachments and links** | Is every expected document attached, and does every link open? | 1 Missing attachments · 2 Link validation | 25 | Each standard with a response |
 | **Completeness** | Is everything that should print actually there? | 3 Placeholder text · 4 Required cover fields | 20 | Each selected standard, and the report itself (the cover) |
-| **Open items** | Is anything still being discussed or edited? | 5 Open comments and unresolved edits | 15 | Each standard with a response |
+| **Open items** | Is anything still being discussed or edited? | 5 Open comments | 15 | Each standard with a response |
 | **Language** | Does it read correctly? | 6 Spelling, grammar and punctuation · 7 Style | 10 | Each standard with a response |
 | **Print and export** | Will it print and export cleanly? | 8 Table format · 9 Image sizes · 10 Illegal characters · 11 Hidden text | 15 | Each standard with a response, and the report itself (output file name, hidden text) |
 | **Accessibility** | Can everyone read it? | 12 Alt text · 13 Headings | 15 | Each standard with a response |
@@ -111,18 +111,18 @@ Within each category, each check gives what it looks at, what a finding says, th
 #### 4 · Required cover fields
 
 - **Looks at:** the institution name and address, the preparer, the required signers and the submit date on the cover. Counted on the report itself.
-- **Finding:** "Cover · Accreditation Liaison · no one holds this role · Assign in Admin".
+- **Finding:** "Cover · Accreditation Liaison · name is empty · type it in Cover".
 - **Severity:** High when a required field is missing (blocks a final, never a draft); Medium when a signer is named but their date is unsigned.
-- **Fixed by:** Step 3, or Admin for the profile and role holders. Also listed under "Before you publish" on Step 4.
+- **Fixed by:** Step 3, where the names are typed for this publication. Also listed under "Before you publish" on Step 4.
 
 ### Open items · weight 15
 
-#### 5 · Open comments and unresolved edits
+#### 5 · Open comments
 
-- **Looks at:** the comment thread and the pending tracked changes of each standard with a response.
+- **Looks at:** the comment thread of each standard with a response (SPOL keeps no tracked changes, so only open comments count).
 - **Finding:** "Open comment · paragraph 2 · "Clarify the recusal rule." · Priya Natarajan, 15 Oct 2026", quoting the comment with its author and date.
 - **Severity:** Medium. Nothing undecided should go to print.
-- **Fixed by:** resolving the comment in the thread or accepting the edit in the editor.
+- **Fixed by:** resolving the comment in the thread.
 
 ### Language · weight 10
 
@@ -203,7 +203,7 @@ Three levels, one meaning each, applied by the rule, never by a person, and each
 | 2 Link validation | SPOL document or evidence file gone or unreadable | External address failing twice; deleted objective or outcome | Redirect; certificate warning | No network; target needs sign-in |  |
 | Completeness | 3 Placeholder text | Any placeholder | — | — | — |
 | 4 Required cover fields | A required field missing | Signer named, date unsigned | — | — |  |
-| Open items | 5 Open comments and unresolved edits | — | Open comment or pending edit | — | Comment service unavailable |
+| Open items | 5 Open comments | — | Open comment | — | Comment service unavailable |
 | Language | 6 Spelling, grammar, punctuation | — | Misspelt word in neither dictionary | Grammar, punctuation; a word only the institution's dictionary knows | Language service unavailable |
 | 7 Style | — | A rule the institution marked required | Every other rule | No style guide configured |  |
 | Print and export | 8 Table format | Wider than the printable page | No header row; row split across pages | Fits only below 85 % | Width cannot be measured |
@@ -338,12 +338,12 @@ Case 4 is intended: the score describes what would print now, and standards left
 
 - **Under the standard's row** on Readiness, one line each: "{Severity} · {Check} · {where} — {detail}", with "Open {code} in All Accreditation". Findings on the report itself appear as a banner above the standards.
 - **In the Review panel,** where the passages that carry a finding are marked in amber in the response as it will print.
-- **In a send back,** as the first part of the compiled comment the holder receives, each finding ticked by default and untickable. Send all back does this for every standard with findings at once.
+- **In a send back,** as the first part of the compiled comment the stage it goes back to receives, each finding ticked by default and untickable. Send all back does this for every standard with findings at once.
 - **In Preview,** for the Print and export findings and Headings: Auto-format fixes tables, images, file-name characters and heading levels in one pass and shows every change before and after.
 - **In the Excel download** of the run on screen (including an out-of-date one), six sheets:  Plain values, filters on every sheet, no formulas. A CSV of the Findings sheet alone is also offered.
     - **Summary:** the readiness score, the six category scores with their weights, the verdicts, approvals, the run date and who ran it.
-    - **Findings:** one row per finding with category, check, standard, severity, points, location, description, suggested action, left out, status and holder.
-    - **Standards:** one row per standard with its points in each category, its chain state and holder.
+    - **Findings:** one row per finding with category, check, standard, severity, points, location, description, suggested action, left out, status and approval stage.
+    - **Standards:** one row per standard with its points in each category, its approval stage and planning unit.
     - **Report:** the findings on the report itself.
     - **Checks:** one row per check with its category and status.
     - **AI findings:** present only when an AI run exists.
@@ -385,7 +385,7 @@ Case 4 is intended: the score describes what would print now, and standards left
 | 2 Link validation | Link Validation | Keep; add severity by cause ("Document file not found on server" is High). |  |
 | Completeness | 3 Placeholder text | — | New; the v6 cover shows exactly the placeholders it catches. |
 | 4 Required cover fields | — | New; v6 collects these fields on "Structure & Branding". |  |
-| Open items | 5 Open comments and unresolved edits | Narrative Comments, "Not Checked" | It must run on every readiness run. |
+| Open items | 5 Open comments | Narrative Comments, "Not Checked" | It must run on every readiness run. |
 | Language | 6 Spelling, grammar and punctuation | Spell Check, under "AI can fix these" | Move into Language; it is neither AI nor fixed by Publish. |
 | 7 Style | — | New. |  |
 | Print and export | 8 Table format | Table Format, "181 issues" | Keep; count tables, not cells. |

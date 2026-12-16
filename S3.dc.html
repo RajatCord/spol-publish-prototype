@@ -103,7 +103,7 @@ button{font-family:inherit;cursor:pointer}
 ::placeholder{color:#5f6b7a;opacity:1}
 .srch{border-color:#8a95a1}.srch:focus-within{outline:2px solid #0b4f9c;outline-offset:2px}
 .cb,.rd{border-color:#6b7784}
-.tgl{background:#fff;border:1.5px solid #6b7784;box-sizing:border-box}.tgl i{background:#6b7784}.tgl[aria-checked="true"]{background:#0b2d4a;border-color:#0b2d4a}.tgl[aria-checked="true"] i{background:#fff}
+.tgl{width:34px;height:20px;flex:0 0 34px;background:#fff;border:1.5px solid #6b7784;box-sizing:border-box;cursor:pointer}.tgl i{top:50%;left:2px;width:13px;height:13px;transform:translateY(-50%);background:#6b7784;transition:left .12s}.tgl[aria-checked="true"]{background:#0b2d4a;border-color:#0b2d4a}.tgl[aria-checked="true"] i{left:16px;background:#fff}
 .segf button[aria-checked="true"]{background:#0b2d4a;color:#fff}
 .rail a[aria-current="page"]{box-shadow:inset 3px 0 0 #fff}
 .btn.p[aria-disabled="true"]{color:#5f6b7a}
@@ -144,7 +144,7 @@ button{font-family:inherit;cursor:pointer}
   <div class="main">
     <header class="hdr">
       <h1>Accreditation</h1>
-      <nav aria-label="Accreditation"><a href="#">Dashboard</a><a href="#">All Accreditation</a><a href="#">Create Cycle</a><a href="L0.dc.html" aria-current="page">Publish</a><a href="#">Document Repository</a></nav>
+      <nav aria-label="Accreditation"><a href="V5.dc.html">Dashboard</a><a href="W0.dc.html">All Accreditation</a><a href="V2.dc.html">Create Cycle</a><a href="L0.dc.html" aria-current="page">Publish</a><a href="#">Document Repository</a></nav>
       <span class="sp"></span>
       
       <button type="button" class="icb" aria-label="Help and Ask SPOL"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><circle cx="12" cy="12" r="9"></circle><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"></path></svg></button>
@@ -157,21 +157,21 @@ button{font-family:inherit;cursor:pointer}
       <span class="meta hide-md" style="display: inline-flex; align-items: center; gap: 5px; color: #1f7a4d;"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 12l5 5L20 7"></path></svg><span style="color: #5f6b7a;">Saved</span></span>
     </nav>
     <main id="main" tabindex="-1" class="body">
-      <div class="ph"><div><h2>Cover & signers</h2><p>What prints on the cover and who signs it. Institution details come from your profile.</p></div><span class="sp"></span></div>
+      <div class="ph"><div><h2>Cover & signers</h2><p>What prints on the cover and who signs it. Everything here is kept with this publication.</p></div><span class="sp"></span></div>
       <div class="cols">
   <div style="display: flex; flex-direction: column; gap: 24px; min-width: 0;">
-    <section class="sec" aria-labelledby="ih"><div class="h3"><h3 id="ih">Institution</h3><span class="m" style="display: inline-flex; align-items: center; gap: 5px;"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>From the institution profile</span><span class="sp"></span><a href="#" style="font-size: 12px;">Edit in Admin › Institution</a></div>
-      <div class="frm"><div><label class="lbl" for="iname">Name</label><input id="iname" class="ctl" value="Westmoor University" readonly></div><div><label class="lbl" for="iaddr">Address</label><input id="iaddr" class="ctl" value="1200 College Avenue, Springfield, IL 62704" readonly></div></div>
+    <section class="sec" aria-labelledby="ih"><div class="h3"><h3 id="ih">Institution</h3><span class="m">Kept with this publication · filled from Draft 3</span></div>
+      <div class="frm"><div><label class="lbl" for="iname">Name of institution <span class="req" aria-hidden="true">*</span></label><input id="iname" class="ctl" value="Westmoor University"></div><div><label class="lbl" for="iaddr">Address</label><input id="iaddr" class="ctl" value="1200 College Avenue, Springfield, IL 62704"></div></div>
     </section>
     <section class="sec" aria-labelledby="ph2"><div class="h3"><h3 id="ph2">People and signers</h3></div>
       <div class="frm">
         <div class="full"><label class="lbl" for="prep">Report preparer <span class="req" aria-hidden="true">*</span></label><span class="selw"><select id="prep" class="ctl"><option>Alex Carter · Accreditation Coordinator</option><option>Tracy Hall · Writer</option></select><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M6 9l6 6 6-6"></path></svg></span></div>
-        <div><label class="lbl" for="ceo">CEO <span class="req" aria-hidden="true">*</span></label><span class="selw"><select id="ceo" class="ctl"><option>Dr. James Okonkwo</option></select><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M6 9l6 6 6-6"></path></svg></span></div>
-        <div><label class="lbl" for="lia">Accreditation Liaison <span class="req" aria-hidden="true">*</span></label><span class="selw"><select id="lia" class="ctl"><option>Dr. Maria Santos</option></select><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M6 9l6 6 6-6"></path></svg></span></div>
+        <div><label class="lbl" for="ceo">CEO name <span class="req" aria-hidden="true">*</span></label><input id="ceo" class="ctl" value="Dr. James Okonkwo"></div>
+        <div><label class="lbl" for="lia">Accreditation Liaison name <span class="req" aria-hidden="true">*</span></label><input id="lia" class="ctl" value="Dr. Maria Santos"></div>
         <div><label class="lbl" for="d1">CEO · date signed <span class="meta">optional</span></label><input id="d1" class="ctl" type="date" aria-describedby="dsh"></div>
         <div><label class="lbl" for="d2">Liaison · date signed <span class="meta">optional</span></label><input id="d2" class="ctl" type="date" aria-describedby="dsh"></div>
       </div>
-      <p class="note" id="dsh">Leave the dates blank until the cover has been signed. The names print on the signature lines either way.</p>
+      <p class="note" id="dsh">Names are typed for each publication, as in SPOL today, and start from the last publication of this cycle. Leave the dates blank until the cover has been signed; the names print on the signature lines either way.</p>
     </section>
     <section class="sec" aria-labelledby="dh2"><div class="h3"><h3 id="dh2">Submit date</h3></div>
       <div class="frm"><div><label class="lbl" for="sdate">Submit date <span class="req" aria-hidden="true">*</span></label><input id="sdate" class="ctl" type="date" required value="{{sdate}}" onInput="{{setDate}}" aria-invalid="{{dateBad}}" aria-describedby="dhint-hint dhint-err"><sc-if value="{{dateBad}}" hint-placeholder-val="{{false}}"><span class="note" id="dhint-err" role="alert" style="color: #a1261a; display: flex; gap: 4px; margin-top: 4px;"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M12 3l10 18H2z"></path><path d="M12 10v4M12 17h.01"></path></svg>Submit date must be after 17 Oct 2026.</span><span id="dhint-hint" class="sr">Must be after 17 Oct 2026.</span></sc-if><sc-if value="{{dateOk}}" hint-placeholder-val="{{true}}"><span class="note" id="dhint-hint" style="display: block; margin-top: 4px;">Must be after 17 Oct 2026. Prints as “Submit by {{dateText}}”.</span><span id="dhint-err" class="sr"></span></sc-if></div></div>

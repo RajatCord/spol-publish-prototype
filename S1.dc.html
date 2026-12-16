@@ -153,7 +153,7 @@ button{font-family:inherit;cursor:pointer}
   <div class="main">
     <header class="hdr">
       <h1>Accreditation</h1>
-      <nav aria-label="Accreditation"><a href="#">Dashboard</a><a href="#">All Accreditation</a><a href="#">Create Cycle</a><a href="L0.dc.html" aria-current="page">Publish</a><a href="#">Document Repository</a></nav>
+      <nav aria-label="Accreditation"><a href="V5.dc.html">Dashboard</a><a href="W0.dc.html">All Accreditation</a><a href="V2.dc.html">Create Cycle</a><a href="L0.dc.html" aria-current="page">Publish</a><a href="#">Document Repository</a></nav>
       <span class="sp"></span>
       
       <button type="button" class="icb" aria-label="Help and Ask SPOL"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><circle cx="12" cy="12" r="9"></circle><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"></path></svg></button>
@@ -187,9 +187,6 @@ button{font-family:inherit;cursor:pointer}
     <sc-if value="{{s.open}}" hint-placeholder-val="{{true}}">
       <sc-for list="{{s.items}}" as="i" hint-placeholder-count="2">
         <div class="g std"><span></span><button type="button" class="cbb" role="checkbox" aria-checked="{{i.cb.aria}}" aria-label="{{i.cbLabel}}" onClick="{{i.check}}"><span class="cb {{i.cb.cls}}"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 12l5 5L20 7"></path></svg></span></button><span class="nm"><span class="code">{{i.c}}</span><span class="t">{{i.n}}</span></span><span class="st {{i.hot}}"><span class="dot {{i.dot}}"></span>{{i.status}}</span></div>
-        <sc-for list="{{i.parts}}" as="p" hint-placeholder-count="0">
-        <div class="g prt"><span></span><button type="button" class="cbb" role="checkbox" aria-checked="{{p.cb.aria}}" aria-label="{{p.cbLabel}}" onClick="{{p.check}}"><span class="cb {{p.cb.cls}}"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 12l5 5L20 7"></path></svg></span></button><span class="nm"><span class="code">{{p.c}}</span><span class="t">{{p.n}}</span></span><span class="st {{p.hot}}"><span class="dot {{p.dot}}"></span>{{p.status}}</span></div>
-        </sc-for>
       </sc-for>
     </sc-if>
   </sc-for>
@@ -205,11 +202,11 @@ button{font-family:inherit;cursor:pointer}
     <span>Outcomes</span><span class="rb"><label class="rbl"><input type="radio" name="mx-outcomes" aria-label="Outcomes: linked in narrative"><span class="rd"><i></i></span></label></span><span class="rb"><label class="rbl"><input type="radio" name="mx-outcomes" checked aria-label="Outcomes: all linked"><span class="rd"><i></i></span></label></span><span class="rb"><label class="rbl"><input type="radio" name="mx-outcomes" aria-label="Outcomes: do not publish"><span class="rd"><i></i></span></label></span>
   </div>
   <div style="display: flex; gap: 10px; align-items: flex-start;"><button type="button" class="tgl" role="switch" aria-checked="true" aria-labelledby="leL" style="margin-top: 2px;"><i></i></button><div><span id="leL" style="font-weight: 500;">List documents and links at the end</span><p class="note">A numbered list after the last section.</p></div></div>
-  <div><h3 class="eyebrow" style="margin: 0;">Response type</h3>
-    <div class="rad" role="radiogroup" aria-label="Response type" style="margin-top: 8px;">
-      <label><input type="radio" name="rtype" checked><span class="rd"><i></i></span><span>Narrative<span class="h">The written response for each standard.</span></span></label>
-      <label><input type="radio" name="rtype"><span class="rd"><i></i></span><span>Institutional Effectiveness<span class="h">From the Institutional Effectiveness plan.</span></span></label>
-      <label><input type="radio" name="rtype"><span class="rd"><i></i></span><span>Institutional<span class="h">The institution-level response.</span></span></label>
+  <div><h3 class="eyebrow" style="margin: 0;">Text to print</h3><p class="note" style="margin-top: 4px;">Every standard has three text slots in All Accreditation. Choose which one prints.</p>
+    <div class="rad" role="radiogroup" aria-label="Text to print" style="margin-top: 8px;">
+      <label><input type="radio" name="rtype" checked><span class="rd"><i></i></span><span>Narrative<span class="h">The Narrative tab: the written response to the standard.</span></span></label>
+      <label><input type="radio" name="rtype"><span class="rd"><i></i></span><span>SACSCOC-2018 response<span class="h">The SACSCOC-2018 tab of each standard: the response to the accreditor.</span></span></label>
+      <label><input type="radio" name="rtype"><span class="rd"><i></i></span><span>Institutional response<span class="h">The Institutional tab of each standard.</span></span></label>
     </div>
   </div>
 </aside></div>
@@ -230,13 +227,14 @@ class Component extends DCLogic {
     
     var SECS = [
       { n: '1', name: 'Integrity', items: [{ c: '1.1', n: 'Integrity', s: 'ok' }] },
-      { n: '2', name: 'Mission', items: [{ c: '2.1', n: 'Institutional Mission', s: 'ok' }] },
+      { n: '2', name: 'Mission', items: [{ c: '2.1', n: 'Institutional Mission', s: 'chg' }] },
       { n: '3', name: 'Governance and Administration', items: [{ c: '3.1', n: 'Governing Board', s: 'ok' }, { c: '3.2', n: 'Board Oversight', s: 'ok' }, { c: '3.3', n: 'Administrative Staff', s: 'todo' }] },
-      { n: '4', name: 'Institutional Effectiveness', items: [{ c: '4.1', n: 'Institutional Planning', s: 'ok' }, { c: '4.2', n: 'Assessment of Outcomes', s: 'rev', parts: [{ c: '4.2.a', n: 'Educational programs', s: 'rev' }, { c: '4.2.b', n: 'Administrative units', s: 'ok' }] }] },
+      { n: '4', name: 'Institutional Effectiveness', items: [{ c: '4.1', n: 'Institutional Planning', s: 'ok' }, { c: '4.2', n: 'Assessment of Outcomes', s: 'rev' }] },
       { n: '5', name: 'Faculty', items: [{ c: '5.1', n: 'Faculty Qualifications', s: 'ok' }, { c: '5.2', n: 'Faculty Evaluation', s: 'ok' }] },
-      { n: '6', name: 'Resources', items: [{ c: '6.1', n: 'Financial Resources', s: 'ok' }, { c: '6.2', n: 'Physical Resources', s: 'rev' }, { c: '6.3', n: 'Library and Learning Resources', s: 'ok' }] }
+      { n: '6', name: 'Resources', items: [{ c: '6.1', n: 'Financial Resources', s: 'ok' }, { c: '6.2', n: 'Physical Resources', s: 'rej' }, { c: '6.3', n: 'Library and Learning Resources', s: 'ok' }] }
     ];
-    var STATUS = { ok: ['Approved', ''], rev: ['In review', 'warn'], todo: ['Not started', 'todo'] };
+    var STATUS = { ok: ['Approved · 3 of 3 stages', ''], chg: ['Approved · changed after approval', 'warn'], rev: ['Awaiting stage 2', 'warn'], rej: ['Rejected at stage 3 · back at stage 2', 'warn'], todo: ['Draft · stage 1', 'todo'] };
+    function apr(s){ return s === 'ok' || s === 'chg'; }
     var sel = st.sel || {}, open = st.open || {};
     function isSel(c){ return sel[c] !== false; }
     function setSel(codes, v){ var n = Object.assign({}, sel); codes.forEach(function(c){ n[c] = v; }); self.setState({ sel: n }); }
@@ -245,17 +243,16 @@ class Component extends DCLogic {
     var nSel = allStd.filter(function(i){ return isSel(i.c); }).length, nUn = allStd.length - nSel;
     function mk(it){ var stt = STATUS[it.s];
       return { c: it.c, n: it.n, status: stt[0], dot: stt[1], hot: it.s === 'ok' ? '' : 'hot', sel: isSel(it.c), cb: isSel(it.c) ? { aria: 'true', cls: 'on' } : { aria: 'false', cls: '' }, cbLabel: 'Include ' + it.c + ' ' + it.n,
-        check: function(){ var codes = [it.c].concat((it.parts || []).map(function(p){ return p.c; })); setSel(codes, !isSel(it.c)); },
-        parts: (it.parts || []).map(mk) }; }
+        check: function(){ setSel([it.c], !isSel(it.c)); } }; }
     var secs = [];
     SECS.forEach(function(s){
       var visible = s.items.filter(function(i){
-        if (st.filter === 'na' && i.s === 'ok') return false;
+        if (st.filter === 'na' && apr(i.s)) return false;
         if (st.filter === 'un' && isSel(i.c)) return false;
         if (q && (i.c + ' ' + i.n).toLowerCase().indexOf(q) < 0) return false;
         return true; });
       if (!visible.length) return;
-      var codes = []; s.items.forEach(function(i){ codes.push(i.c); (i.parts || []).forEach(function(p){ codes.push(p.c); }); });
+      var codes = s.items.map(function(i){ return i.c; });
       var k = s.items.filter(function(i){ return isSel(i.c); }).length;
       var cb = k === s.items.length ? { aria: 'true', cls: 'on' } : k === 0 ? { aria: 'false', cls: '' } : { aria: 'mixed', cls: 'mix' };
       var isOpen = open[s.n] !== false;
@@ -264,10 +261,10 @@ class Component extends DCLogic {
         cb: cb, cbLabel: 'Select all standards in section ' + s.n, check: function(){ setSel(codes, k !== s.items.length); },
         items: visible.map(mk) });
     });
-    var na = allStd.filter(function(i){ return i.s !== 'ok' && isSel(i.c); });
+    var na = allStd.filter(function(i){ return !apr(i.s) && isSel(i.c); });
     var half = Math.ceil(secs.length / 2);
     Object.assign(base, { secs: secs, colA: secs.slice(0, half), colB: secs.slice(half), noRows: secs.length === 0, nUn: nUn, selLine: nSel + ' of 12 selected', naLine: na.length + ' not approved',
-      naNote: na.length ? (na.length + ' selected standards are not approved yet (' + na.map(function(i){ return i.c; }).join(', ') + '). You can still publish an internal draft; a final needs every selected standard approved.') : 'Every selected standard is approved.',
+      naNote: (na.length ? (na.length + ' selected standards have not passed every approval stage yet (' + na.map(function(i){ return i.c; }).join(', ') + '). You can still publish an internal draft; a final needs every selected standard approved at all 3 stages.') : 'Every selected standard is approved at all 3 stages.') + (isSel('2.1') ? ' 2.1 was edited after its final approval, so a final also needs it re-approved or its approved version restored.' : '') + ' Stages come from the SACSCOC-2018 source: 1 Writing (each standard\'s planning unit), 2 Liaison review, 3 Steering committee approval.',
       q: st.q, setQ: function(e){ self.setState({ q: e.target.value }); },
       fAll: st.filter === 'all', fNA: st.filter === 'na', fUn: st.filter === 'un',
       setAll: function(){ self.setState({ filter: 'all' }); }, setNA: function(){ self.setState({ filter: 'na' }); }, setUn: function(){ self.setState({ filter: 'un' }); }, filterNA: function(e){ e.preventDefault(); self.setState({ filter: 'na' }); },

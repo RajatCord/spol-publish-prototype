@@ -8,6 +8,8 @@ Engineering notes · Publish workflow · frozen 21 Oct 2026
 
 # Publish: engineering notes
 
+Superseded on 16 Dec 2026 for the approval model: SPOL assigns work to planning units and moves standards through the source's approval stages, and a send back goes one stage back. Where these notes speak of a holder, a reader or an editor, or of signers from a profile, the functional handoff's "Before Publish" section and its mapping tables apply.
+
 **Reference material, not the specification.** This is the earlier, technical version of the handoff: a proposed data model, service contracts, ledger rules, audit entry names and per-control accessibility attributes. The product specification is the [functional handoff](handoff.html); where the two differ, the functional handoff wins, and the build team owns the technical design. The readiness score formula in these notes is superseded by readiness-score v1, defined in "The readiness checks".
 
 Everything the development team needs to build the polished Publish workflow as prototyped: scope, the data model, the state machine, each screen control by control, the AI calls, credits, audit, accessibility, acceptance criteria and the open questions. Nothing here adds a goal the prototype does not show; it makes the prototype precise.
