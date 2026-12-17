@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>All Accreditation · 6.2 Physical Resources</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Poppins:wght@500;600&family=Source+Serif+4:wght@400;600&display=swap">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#0b4f9c}a:hover{color:#083a73}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:2px solid #0b4f9c;outline-offset:2px}
+.rail :focus-visible,.btn.p:focus-visible{outline:2px solid #ffffff;box-shadow:0 0 0 4px #0b4f9c}
+.skip{position:absolute;left:8px;top:-60px;background:#fff;color:#0b2d4a;padding:10px 14px;border-radius:6px;font-size:14px;z-index:10}.skip:focus{top:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.app{container-type:inline-size;font-family:'IBM Plex Sans','Segoe UI',system-ui,sans-serif;color:#15202b;background:#fff;min-height:100vh;font-size:13px;line-height:20px}
+.shell{display:flex;align-items:stretch;min-height:100vh}
+.rail{flex:0 0 56px;background:#0b2d4a;display:flex;flex-direction:column;align-items:center;gap:6px;padding-block:12px}
+.rail a{color:#b7c6d6;display:flex;padding:8px;border-radius:8px}.rail a:hover{color:#fff;background:#163c5e}.rail a[aria-current="page"]{color:#fff;background:#1b4a72}
+.logo{width:32px;height:32px;border-radius:8px;background:#fff;color:#0b2d4a;font:600 9px/1 Poppins,sans-serif;letter-spacing:.04em;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
+.main{flex:1 1 auto;min-width:0;display:flex;flex-direction:column}
+.hdr{display:flex;align-items:center;gap:4px;padding:0 20px;height:48px;border-bottom:1px solid #e6e9ee;box-sizing:border-box}
+.hdr h1{margin:0 20px 0 0;font:600 15px/20px Poppins,sans-serif;color:#15202b}
+.hdr nav{display:flex;gap:2px;align-self:stretch;align-items:stretch;overflow-x:auto}
+.hdr nav a{display:inline-flex;align-items:center;padding:0 10px;color:#5f6b7a;text-decoration:none;font-weight:500;border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap}
+.hdr nav a:hover{color:#15202b}.hdr nav a[aria-current="page"]{color:#0b2d4a;border-bottom-color:#0b2d4a}
+.hdr .sp{flex-grow:1}
+.srch{display:flex;align-items:center;gap:6px;border:1px solid #d7dde5;border-radius:6px;height:30px;padding:0 8px;color:#6b7784;min-width:0;background:#fff}
+.srch input{border:0;outline:0;font:inherit;color:#15202b;background:transparent;width:150px;min-width:0}
+.icb{border:0;background:transparent;width:32px;height:32px;border-radius:6px;color:#5f6b7a;display:inline-flex;align-items:center;justify-content:center}.icb:hover{background:#f1f3f6;color:#15202b}
+.av{width:28px;height:28px;border-radius:50%;background:#0b2d4a;color:#fff;font-size:11px;font-weight:600;display:inline-flex;align-items:center;justify-content:center;border:0;margin-left:4px}
+.pill{border:1px solid #d7dde5;background:#fff;border-radius:6px;height:30px;padding:0 10px;font-size:13px;color:#15202b;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.wz{display:flex;align-items:center;gap:16px;padding:0 20px;height:44px;border-bottom:1px solid #e6e9ee;box-sizing:border-box;background:#fafbfc}
+.crumb{display:inline-flex;align-items:center;gap:6px;color:#5f6b7a;white-space:nowrap;min-width:0}
+.crumb a{color:#5f6b7a;text-decoration:none}.crumb a:hover{color:#15202b}
+.crumb b{color:#15202b;font-weight:600}
+.stp{display:flex;align-items:center;gap:4px;list-style:none;margin:0 0 0 auto;padding:0;overflow-x:auto}
+.stp li{display:inline-flex;align-items:center;gap:6px;color:#5f6b7a;white-space:nowrap;padding:4px 8px;border-radius:6px}
+.stp li .n{width:18px;height:18px;border-radius:50%;border:1.5px solid #9aa6b3;display:inline-flex;align-items:center;justify-content:center;font-size:11px;font-weight:600;box-sizing:border-box}
+.stp li[aria-current="step"]{color:#0b2d4a;font-weight:600;background:#e8eef5}.stp li[aria-current="step"] .n{background:#0b2d4a;border-color:#0b2d4a;color:#fff}
+.stp li.done .n{background:#1f7a4d;border-color:#1f7a4d;color:#fff}.stp li.done a{color:#5f6b7a;text-decoration:none}.stp li.done a:hover{color:#15202b}
+.stp .sep{color:#c4ccd5}
+.chip{display:inline-flex;align-items:center;gap:6px;height:20px;padding:0 8px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.02em;white-space:nowrap;text-transform:uppercase}
+.chip.blue{background:#e8eef5;color:#0b2d4a}.chip.amber{background:#fdf3e2;color:#8a4b00}.chip.green{background:#e4f3ea;color:#1f6b45}.chip.grey{background:#eef1f4;color:#5f6b7a}.chip.red{background:#fdecea;color:#a1261a}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#1f7a4d;flex:0 0 7px}.dot.warn{background:#a86f00}.dot.todo{background:transparent;border:1.5px solid #9aa6b3;box-sizing:border-box}.dot.blue{background:#0b4f9c}.dot.red{background:#c0392b}
+.st{display:inline-flex;align-items:center;gap:7px;font-size:12px;color:#5f6b7a;white-space:nowrap}.st.hot{color:#8a4b00}
+.body{padding:20px 24px 28px;display:flex;flex-direction:column;gap:20px;max-width:1480px;box-sizing:border-box;width:100%}
+.ph{display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.ph h2{margin:0;font:600 20px/28px Poppins,sans-serif;color:#15202b}
+.ph p{margin:2px 0 0;color:#5f6b7a;max-width:70ch}
+.ph .sp{flex-grow:1}
+.h3{display:flex;align-items:baseline;gap:10px;padding-bottom:6px;border-bottom:1px solid #e6e9ee}
+.h3 h3{margin:0;font:600 14px/20px Poppins,sans-serif}
+.h3 .m{color:#5f6b7a;font-size:12px}.h3 .sp{flex-grow:1}
+.eyebrow{font-size:11px;line-height:16px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#5f6b7a}
+.meta{font-size:12px;line-height:16px;color:#5f6b7a}
+.note{font-size:12px;line-height:16px;color:#5f6b7a;margin:0}
+.btn{border:1px solid transparent;border-radius:6px;height:32px;padding:0 12px;font-size:13px;font-weight:500;display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;box-sizing:border-box;white-space:nowrap;background:#fff;color:#15202b}
+.btn.p{background:#0b2d4a;color:#fff}.btn.p:hover{background:#0a2540;color:#fff}
+.btn.s{border-color:#8a95a1;color:#15202b}.btn.s:hover{background:#f1f3f6}
+.btn.t{color:#0b4f9c;padding:0 6px}.btn.t:hover{text-decoration:underline}
+.btn.d{background:#a1261a;color:#fff}
+.btn[aria-disabled="true"]{background:#e6e9ee;color:#7b8794;border-color:transparent;cursor:not-allowed}
+.btn.s[aria-disabled="true"]{background:#fff;color:#9aa6b3;border-color:#e6e9ee}
+.btn.w{width:100%}
+.ctl{height:32px;border:1px solid #8a95a1;border-radius:6px;padding:0 10px;font:400 13px/20px 'IBM Plex Sans',system-ui,sans-serif;color:#15202b;background:#fff;box-sizing:border-box;width:100%;min-width:0}
+.ctl:hover{border-color:#9aa6b3}.ctl[readonly]{background:#f6f8fa;color:#3d4955}
+.selw{position:relative;display:block}.selw select{appearance:none;-webkit-appearance:none;padding-right:30px}
+.selw svg{position:absolute;right:9px;top:50%;transform:translateY(-50%);pointer-events:none;color:#5f6b7a}
+.lbl{font-size:12px;line-height:16px;font-weight:500;color:#3d4955;display:block;margin-bottom:4px}
+.segf{display:inline-flex;border:1px solid #8a95a1;border-radius:6px;overflow:hidden;height:30px;background:#fff}
+.segf button{border:0;background:transparent;padding:0 10px;font-size:12px;font-weight:500;color:#3d4955;border-left:1px solid #e6e9ee;display:inline-flex;align-items:center;gap:6px}
+.segf button:first-child{border-left:0}.segf button[aria-pressed="true"]{background:#0b2d4a;color:#fff}
+.segf .n{opacity:.75;font-weight:400}
+.cb{width:16px;height:16px;border:1.5px solid #9aa6b3;border-radius:4px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;background:#fff;color:#fff;flex:0 0 16px}
+.cb.on{background:#0b2d4a;border-color:#0b2d4a}.cb.mix{background:#0b2d4a;border-color:#0b2d4a}
+.cbb{border:0;background:transparent;padding:0;display:inline-flex;width:28px;height:28px;align-items:center;justify-content:center;border-radius:6px}
+.cbb:hover .cb{border-color:#0b2d4a}
+.rd{width:15px;height:15px;border-radius:50%;border:1.5px solid #9aa6b3;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;flex:0 0 15px;background:#fff}
+.rd[aria-checked="true"],[aria-checked="true"]>.rd{border-color:#0b2d4a}.rd[aria-checked="true"] i,[aria-checked="true"]>.rd i{display:block;width:7px;height:7px;border-radius:50%;background:#0b2d4a}
+.rad{display:flex;flex-direction:column;gap:6px}
+.rad button{display:grid;grid-template-columns:15px minmax(0,1fr);column-gap:10px;align-items:start;text-align:left;border:0;background:transparent;padding:3px 0;font-size:13px;color:#15202b;width:100%}
+.rad .rd{margin-top:3px}.rad .h{display:block;font-size:12px;line-height:16px;color:#5f6b7a}
+.tgl{width:32px;height:18px;border-radius:99px;border:0;background:#c9d1da;position:relative;padding:0;flex:0 0 32px}.tgl[aria-checked="true"]{background:#0b2d4a}.tgl i{position:absolute;top:2px;left:2px;width:14px;height:14px;border-radius:50%;background:#fff}.tgl[aria-checked="true"] i{left:16px}
+.al{border-radius:6px;padding:8px 12px;font-size:12px;line-height:18px;display:flex;gap:8px;align-items:flex-start}
+.al.ok{background:#e4f3ea;color:#1f5e3d}.al.warn{background:#fdf3e2;color:#5c3b00}.al.info{background:#eef3f9;color:#0b2d4a}
+.ft{position:sticky;bottom:0;background:#fff;border-top:1px solid #e6e9ee;padding:10px 24px;display:flex;align-items:center;gap:10px;z-index:3}
+.ft .sp{flex-grow:1}.ft .why{font-size:12px;color:#5f6b7a}
+.row{display:grid;align-items:center;column-gap:16px;padding:0 12px;min-height:44px;border-bottom:1px solid #eceff3;position:relative}
+.row:hover{background:#f7f9fb}
+.row .tt{font-weight:600;color:#15202b;text-decoration:none}.row .tt:hover{color:#0b4f9c}.row .tt::after{content:"";position:absolute;inset:0}
+.row .ab{position:relative;z-index:1}
+.hrow{display:grid;column-gap:16px;padding:0 12px;height:32px;align-items:center;font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#5f6b7a;border-bottom:1px solid #e6e9ee}
+.kv{display:grid;grid-template-columns:120px minmax(0,1fr);row-gap:6px;column-gap:12px;font-size:13px}.kv dt{color:#5f6b7a;margin:0}.kv dd{margin:0}
+.thumb{width:36px;height:46px;border-radius:2px;background:#fff;border:1px solid #c9d1da;position:relative;overflow:hidden;flex:0 0 36px;box-sizing:border-box}
+.thumb i{position:absolute;left:6px;right:6px;height:2px;background:#dfe4ea}.thumb b{position:absolute;left:6px;right:12px;top:6px;height:3px;background:#0b2d4a}
+.thumb .tag{position:absolute;left:0;right:0;bottom:0;background:#0b2d4a;color:#fff;font-size:7px;line-height:10px;font-weight:600;text-align:center;letter-spacing:.04em}
+.thumb.lg{width:64px;height:84px;flex-basis:64px}
+::placeholder{color:#5f6b7a;opacity:1}
+.srch{border-color:#8a95a1}.srch:focus-within{outline:2px solid #0b4f9c;outline-offset:2px}
+.cb,.rd{border-color:#6b7784}
+.tgl{width:34px;height:20px;flex:0 0 34px;background:#fff;border:1.5px solid #6b7784;box-sizing:border-box;cursor:pointer}.tgl i{top:50%;left:2px;width:13px;height:13px;transform:translateY(-50%);background:#6b7784;transition:left .12s}.tgl[aria-checked="true"]{background:#0b2d4a;border-color:#0b2d4a}.tgl[aria-checked="true"] i{left:16px;background:#fff}
+.segf button[aria-checked="true"]{background:#0b2d4a;color:#fff}
+.rail a[aria-current="page"]{box-shadow:inset 3px 0 0 #fff}
+.btn.p[aria-disabled="true"]{color:#5f6b7a}
+.ph p{max-width:64ch}
+.rad label{display:grid;grid-template-columns:15px minmax(0,1fr);column-gap:10px;align-items:start;text-align:left;padding:3px 0;font-size:13px;color:#15202b;width:100%;cursor:pointer;position:relative}
+.rad input,.rbl input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+.rad input:checked+.rd,.rbl input:checked+.rd{border-color:#0b2d4a}.rad input:checked+.rd i,.rbl input:checked+.rd i{display:block;width:7px;height:7px;border-radius:50%;background:#0b2d4a}
+.rad input:focus-visible+.rd,.rbl input:focus-visible+.rd{outline:2px solid #0b4f9c;outline-offset:2px}
+.rbl{display:inline-flex;position:relative;width:28px;height:28px;align-items:center;justify-content:center;cursor:pointer}
+.btn.danger{color:#a1261a;border-color:#a1261a}
+@container (max-width: 1100px){ .hide-md{display:none!important} .wz{height:auto;flex-wrap:wrap;padding-block:6px;row-gap:4px} .stp{margin-left:0;flex-basis:100%} }
+@container (max-width: 640px){ .rail{display:none} .hdr{padding:0 12px} .hdr nav a{padding:0 8px} .hdr h1{margin-right:8px} .body{padding:16px} .ft{padding:10px 16px;flex-wrap:wrap} .ft .btn.p{width:100%;order:9} .stp li span.lb{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap} .stp li[aria-current="step"] span.lb{display:inline} .btn,.ctl{height:40px} .hide-sm{display:none!important} .row{grid-template-columns:minmax(0,1fr)!important;row-gap:4px;padding:10px 12px} .hrow{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)} }
+@container (min-width: 2200px){ .shell{zoom:1.15} }
+@container (min-width: 2800px){ .shell{zoom:1.35} }
+
+
+.aa{display:grid;grid-template-columns:300px minmax(0,1fr);gap:0;border:1px solid #e6e9ee;border-radius:8px;overflow:hidden;background:#fff;min-height:820px}
+.tree{border-right:1px solid #e6e9ee;background:#f8f9fb;padding:8px;display:flex;flex-direction:column;gap:4px}
+.tree h4{margin:8px 6px 4px;font:600 12px/16px 'IBM Plex Sans',system-ui,sans-serif;color:#3d4955;display:flex;justify-content:space-between}
+.tree h4 span{font-weight:400;color:#5f6b7a;white-space:nowrap;margin-left:8px}
+.tree a{display:block;padding:8px 10px;border:1px solid #e6e9ee;border-radius:6px;background:#fff;color:#15202b;text-decoration:none;font-size:13px;line-height:18px}
+.tree a[aria-current="true"]{background:#e8eef5;border-color:#0b2d4a}
+.tree a .meta{display:block}
+.tree .bar{display:inline-flex;gap:2px;margin-bottom:3px}.tree .bar i{width:10px;height:5px;border-radius:2px;background:#dfe4ea}.tree .bar i.f{background:#0b2d4a}
+.stdp{padding:18px 24px;display:flex;flex-direction:column;gap:12px}
+.stdh{display:flex;align-items:flex-start;gap:12px}
+.stdh h2{margin:0;font:600 20px/26px Poppins,sans-serif}
+.stdh .sp{flex-grow:1}
+.prog{display:inline-flex;align-items:center;gap:8px;font-size:12px;color:#5f6b7a}.prog i{width:60px;height:6px;border-radius:3px;background:#dfe4ea;position:relative;overflow:hidden}.prog i::after{content:'';position:absolute;left:0;top:0;bottom:0;width:50%;background:#0b2d4a}
+.ttabs{display:flex;border-bottom:1px solid #e6e9ee;margin-top:4px}
+.ttabs button{border:0;background:transparent;padding:8px 2px 10px;margin-right:22px;font:500 13px/18px 'IBM Plex Sans',system-ui,sans-serif;color:#5f6b7a;border-bottom:2px solid transparent}
+.ttabs button[aria-selected="true"]{color:#0b2d4a;border-bottom-color:#0b2d4a}
+.ttabs .tlink{padding:8px 2px 10px;margin-right:22px;font:500 13px/18px 'IBM Plex Sans',system-ui,sans-serif;color:#0b4f9c}
+.eyeb{font:600 11px/16px 'IBM Plex Sans',system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#5f6b7a;margin:8px 0 2px}
+.stdp blockquote{margin:0;padding:4px 12px;border-left:3px solid #c9d1da;color:#3d4955;font-style:italic;font-size:14px;line-height:21px}
+.nar p{margin:0 0 10px;font-size:14px;line-height:23px;max-width:76ch}
+.nar ul{margin:0 0 10px;padding-left:22px;max-width:76ch;font-size:14px;line-height:23px}
+.nar a,.edc a{color:#0b4f9c}
+.docl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;max-width:640px}
+.docl li{display:flex;align-items:center;gap:10px;padding:8px 10px;border:1px solid #e6e9ee;border-radius:6px;font-size:13px}
+.docl .meta{display:block}
+.ty{width:30px;height:30px;border-radius:6px;background:#eef1f4;display:inline-flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:#5f6b7a;flex:0 0 30px}
+.ty.pdf{background:#fdecea;color:#a1261a}
+/* modal editor */
+.wov{position:fixed;inset:0;background:rgba(21,32,43,.45);z-index:30;display:flex;align-items:flex-start;justify-content:center;padding:28px 24px}
+.wdlg{background:#fff;border-radius:10px;width:100%;max-width:1360px;box-shadow:0 20px 48px rgba(21,32,43,.28);display:flex;flex-direction:column;max-height:calc(100vh - 56px)}
+.wdh{display:flex;align-items:flex-start;gap:12px;padding:16px 20px 12px;border-bottom:1px solid #e6e9ee}
+.wdh h2{margin:0;font:600 17px/22px Poppins,sans-serif}
+.wdh .sp{flex-grow:1}
+.wbody{display:grid;grid-template-columns:minmax(0,1fr) 430px;min-height:0;flex:1 1 auto}
+.wl{display:flex;flex-direction:column;min-width:0;border-right:1px solid #e6e9ee}
+.std{padding:12px 20px;border-bottom:1px solid #e6e9ee;background:#fbfcfd}
+.std b{display:block;font-size:13px}
+.std p{margin:2px 0 0;font-size:12.5px;line-height:18px;color:#3d4955;max-width:80ch;font-style:italic}
+.tb{display:flex;align-items:center;gap:2px;padding:6px 12px;border-bottom:1px solid #e6e9ee;position:relative}
+.tb .icb{width:30px;height:30px;color:#3d4955;font-weight:600;font-size:13px}
+.tb .sep{width:1px;height:20px;background:#e6e9ee;margin:0 6px}
+.tb .sel{height:30px;border:1px solid #c9d1da;border-radius:6px;padding:0 8px;font-size:13px;display:inline-flex;align-items:center;gap:6px;background:#fff}
+.btn.ai{background:linear-gradient(90deg,#4f46e5,#7c3aed);color:#fff;border:0}
+.btn.ai[aria-expanded="true"]{box-shadow:0 0 0 3px #d9d1ff}
+.menu{position:absolute;right:12px;top:42px;z-index:8;width:360px;background:#fff;border:1px solid #d7dde5;border-radius:8px;box-shadow:0 12px 32px rgba(21,32,43,.16);padding:6px;display:flex;flex-direction:column;gap:2px}
+.menu button{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:start;text-align:left;border:0;background:transparent;border-radius:6px;padding:8px 10px;width:100%;cursor:pointer;color:#15202b}
+.menu button:hover{background:#f3f0ff}
+.menu button[aria-disabled="true"]{color:#8a95a1;cursor:default}
+.menu button[aria-disabled="true"]:hover{background:transparent}
+.menu .ico{width:28px;height:28px;border-radius:6px;background:#f3f0ff;color:#4b2fd0;display:inline-flex;align-items:center;justify-content:center}
+.menu button[aria-disabled="true"] .ico{background:#f1f3f6;color:#8a95a1}
+.menu b{display:block;font-size:13px;line-height:18px}
+.menu span.d{display:block;font-size:12px;line-height:16px;color:#5f6b7a}
+.menu button[aria-disabled="true"] span.d{color:#8a95a1}
+.menu .cr{font-size:12px;color:#5f6b7a;white-space:nowrap;padding-top:1px}
+.menu .mf{padding:8px 10px 4px;border-top:1px solid #e6e9ee;margin-top:4px;font-size:12px;line-height:16px;color:#5f6b7a}
+.run{display:flex;align-items:center;gap:14px;padding:10px 20px;border-bottom:1px solid #e6e9ee;background:#f6f4ff;font-size:13px;cursor:pointer}
+.run .steps{display:inline-flex;gap:14px;color:#5f6b7a}
+.run .steps span{display:inline-flex;align-items:center;gap:5px}
+.run .steps i{width:9px;height:9px;border-radius:50%;border:1.5px solid #8a95a1;display:inline-block}
+.run .steps i.d{background:#5b3df5;border-color:#5b3df5}.run .steps i.c{border-color:#5b3df5;box-shadow:inset 0 0 0 2px #fff,inset 0 0 0 5px #5b3df5}
+.run .sp{flex-grow:1}
+.edc{padding:18px 22px 24px;font:400 14px/23px 'IBM Plex Sans',system-ui,sans-serif;color:#15202b;overflow:auto}
+.edc p{margin:0 0 12px;max-width:76ch}
+.edc ul{margin:0 0 12px;padding-left:22px;max-width:76ch}
+.hint{margin:0 0 12px;font-size:12px;color:#5f6b7a;display:flex;align-items:center;gap:6px}
+ins{background:#e4f3ea;text-decoration:none;border-bottom:2px solid #2f8f5b;padding:0 1px}
+del{background:#fdecea;color:#a1261a;text-decoration:line-through;padding:0 1px}
+.cit{display:inline-flex;align-items:center;height:18px;padding:0 5px;border-radius:4px;font-size:11px;font-weight:600;vertical-align:baseline;margin:0 1px;color:#0b4f9c;background:#e8eef5;white-space:nowrap}
+.cit.new{border:1px dashed #5b3df5;color:#4b2fd0;background:#f3f0ff}
+.sug{border-left:3px solid #2f8f5b;background:#f2f9f5;border-radius:0 8px 8px 0;padding:10px 12px;max-width:76ch;margin:0 0 12px}
+.sug .tag{display:block;font-size:11px;line-height:16px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#1f6b45;margin-bottom:4px}
+.sug .sa{display:flex;gap:8px;margin-top:10px}
+.chg{position:relative}
+.ca{display:none;position:absolute;left:0;bottom:100%;padding-bottom:3px;z-index:4;gap:4px;white-space:nowrap}
+.chg:hover .ca{display:inline-flex}
+.ca button{height:24px;border-radius:5px;border:1px solid #c9d1da;background:#fff;font:600 12px/1 'IBM Plex Sans',system-ui,sans-serif;padding:0 8px;cursor:pointer;box-shadow:0 2px 6px rgba(21,32,43,.12);display:inline-flex;align-items:center;gap:4px}
+.ca button.y{color:#1f6b45}.ca button.n{color:#a1261a}
+.sug p{margin:0}
+.ban{display:flex;align-items:center;gap:10px;padding:8px 20px;border-bottom:1px solid #bfe3cc;background:#e4f3ea;font-size:13px}
+.ban .sp{flex-grow:1}
+.ebar{display:flex;justify-content:space-between;padding:6px 20px;border-top:1px solid #e6e9ee;font-size:12px;color:#5f6b7a}
+/* right column */
+.wr{display:flex;flex-direction:column;min-width:0;overflow:auto}
+.wtabs{display:flex;padding:0 20px;border-bottom:1px solid #e6e9ee}
+.wtabs button{border:0;background:transparent;padding:10px 2px;margin-right:16px;font:500 13px/18px 'IBM Plex Sans',system-ui,sans-serif;color:#5f6b7a;border-bottom:2px solid transparent;display:inline-flex;align-items:center;gap:6px;cursor:pointer}
+.wtabs button[aria-selected="true"]{color:#0b2d4a;border-bottom-color:#0b2d4a}
+.wtabs .n{display:inline-block;min-width:18px;padding:0 5px;border-radius:9px;background:#eef1f4;color:#5f6b7a;font-size:11px;line-height:18px;text-align:center}
+.wtabs button[aria-selected="true"] .n{background:#0b2d4a;color:#fff}
+.rph{padding:20px 22px 18px;display:flex;flex-direction:column;gap:14px;border-bottom:1px solid #e6e9ee}
+.rph .verdict{margin:0;font-size:13.5px;line-height:20px;color:#15202b}
+.rph .safe{margin:0;font-size:12.5px;line-height:18px;color:#3d4955;background:#f7f8fa;border-radius:8px;padding:10px 12px}
+.rph h3{margin:0;font:600 15px/20px Poppins,sans-serif;display:flex;align-items:center;gap:8px}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.tile{border:1px solid #e6e9ee;border-radius:8px;padding:12px 12px 10px;background:#fff;text-align:left;cursor:pointer;font:inherit;color:inherit}
+.tile b{display:block;font:600 20px/26px Poppins,sans-serif;margin-bottom:2px}
+.tile .tl{font-size:12px;line-height:16px;color:#5f6b7a;display:block}
+.tile b *{font:inherit}
+.tile[aria-expanded="true"]{border-color:#0b2d4a;background:#f3f6fa}
+.grp{padding:18px 22px;border-bottom:1px solid #e6e9ee}
+.grp h4{margin:0 0 12px;font:600 12px/16px 'IBM Plex Sans',system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#5f6b7a}
+.gl{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:16px}
+.gl li{display:grid;grid-template-columns:18px minmax(0,1fr) auto;gap:10px;font-size:13px;line-height:19px;align-items:start}
+.gl .ia{display:inline-flex;gap:6px;align-items:center;white-space:nowrap}
+.yn{width:30px;height:30px;border-radius:6px;border:1px solid #c9d1da;background:#fff;color:#3d4955;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.yn.y:hover{border-color:#1f6b45;color:#1f6b45;background:#e4f3ea}.yn.n:hover{border-color:#a1261a;color:#a1261a;background:#fdecea}
+.done{font-size:12px;color:#5f6b7a}.done b{font-weight:600}.done b.a{color:#1f6b45}.done b.r{color:#a1261a}
+.lnk{border:0;background:none;padding:0;color:#0b4f9c;font:inherit;font-size:12px;cursor:pointer;text-decoration:underline}
+.gl .m{width:18px;height:18px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:#fff;margin-top:1px}
+.gl .m.ok{background:#1f6b45}.gl .m.pt{background:#a86f00}.gl .m.no{background:#a1261a}.gl .m.ai{background:#5b6f86}.gl .m.q{background:#fff;border:1.5px solid #8a95a1;color:#3d4955}
+.gl .to{display:block;color:#5f6b7a}
+.gl .act{display:flex;gap:8px;margin-top:8px}
+.gl .btn{height:28px;font-size:12px;padding:0 10px}
+.dec{background:#fdf3e2;border-bottom:1px solid #f0d9a0}
+.rpf{padding:16px 22px;font-size:12px;line-height:17px;color:#5f6b7a;margin:0}
+.docs{list-style:none;margin:0;padding:10px 12px;display:flex;flex-direction:column;gap:4px}
+.docs li{display:flex;align-items:center;gap:10px;padding:7px 10px;border:1px solid #e6e9ee;border-radius:6px;font-size:13px}
+.docs .meta{display:block}
+.cmt{margin:12px;border:1px solid #e6e9ee;border-radius:8px;padding:10px 12px;font-size:13px;line-height:18px}
+.cmt q{display:block;color:#5f6b7a;font-style:italic;margin:4px 0}
+.wdf{display:flex;justify-content:flex-end;gap:10px;padding:12px 20px;border-top:1px solid #e6e9ee}
+.tag-done{display:inline-flex;align-items:center;gap:6px;color:#1f6b45;font-weight:600;font-size:13px}
+.apv{display:flex;align-items:stretch;gap:0;border:1px solid #e6e9ee;border-radius:8px;overflow:hidden;background:#fff}
+.apv .stg{flex:1 1 0;padding:8px 12px;border-right:1px solid #e6e9ee;font-size:12.5px;line-height:17px;min-width:0}
+.apv .stg:last-of-type{border-right:0}.apv .stg b{display:flex;align-items:center;gap:6px;font-size:12px;letter-spacing:.02em}
+.apv .stg.cur{background:#fdf3e2}.apv .stg .meta{display:block}
+.sd{width:10px;height:10px;border-radius:50%;display:inline-block;border:1.5px solid #8a95a1;flex:0 0 10px;box-sizing:border-box}.sd.ok{background:#1f6b45;border-color:#1f6b45}.sd.rej{background:#a1261a;border-color:#a1261a}.sd.cur{background:#a86f00;border-color:#a86f00}
+.apvx{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:12.5px;line-height:18px;color:#3d4955}
+.slots{display:inline-flex;border:1px solid #c9d1da;border-radius:6px;overflow:hidden}.slots button{border:0;border-right:1px solid #c9d1da;background:#fff;height:26px;padding:0 10px;font:500 12px/1 'IBM Plex Sans',system-ui,sans-serif;color:#3d4955}.slots button:last-child{border-right:0}.slots button[aria-pressed="true"]{background:#0b2d4a;color:#fff}
+.vl{list-style:none;margin:0;padding:10px 12px;display:flex;flex-direction:column;gap:6px}.vl li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;padding:8px 10px;border:1px solid #e6e9ee;border-radius:6px;font-size:13px}.vl li .meta{display:block}
+
+@container (max-width: 1100px){ .aa{grid-template-columns:minmax(0,1fr)} .tree{display:none} .wbody{grid-template-columns:minmax(0,1fr)} .wl{border-right:0;border-bottom:1px solid #e6e9ee} .menu{width:min(360px,calc(100vw - 48px))} }
+
+.pbf{border:1px solid #f0c9c4;background:#fdf4f3;border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:8px}
+.pbf h3{margin:0;font:600 13px/18px 'IBM Plex Sans',system-ui,sans-serif;color:#15202b}
+.pbf ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.pbf li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:start;font-size:13px;line-height:18px}
+.pbf .m{width:18px;height:18px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#fff;background:#a1261a}
+.pbf .m.ok{background:#1f6b45}.pbf .m.mid{background:#8a95a1}
+.pbf .meta{display:block}
+.pick{border:1px solid #c9d1da;border-radius:8px;padding:8px;max-width:640px;display:flex;flex-direction:column;gap:6px;background:#fff}
+.pick li{justify-content:space-between}
+.empt{font-size:13px;color:#5f6b7a;padding:10px;border:1px dashed #c9d1da;border-radius:6px;max-width:640px}
+.okb2{display:flex;align-items:center;gap:10px;padding:8px 12px;border-radius:8px;background:#e9f5ee;border:1px solid #bfe0cc;font-size:13px}
+.tree h4 span{font-weight:400;color:#5f6b7a;white-space:nowrap;margin-left:8px}
+
+</style>
+</helmet>
+<div class="app"><div class="shell"><a href="#main" class="skip">Skip to main content</a>
+  <nav class="rail" aria-label="SPOL modules">
+    <span class="logo" role="img" aria-label="SPOL">SPOL</span>
+    <a href="#" aria-label="Home"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg></a><a href="#" aria-label="Planning"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg></a><a href="#" aria-label="Assessment"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></a><a href="#" aria-label="Accreditation" aria-current="page"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M3 10l9-6 9 6M5 10v9M19 10v9M9 10v9M15 10v9M3 21h18"></path></svg></a><a href="#" aria-label="Reports"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><rect x="5" y="3" width="14" height="18" rx="2"></rect><path d="M9 8h6M9 12h6M9 16h4"></path></svg></a><a href="#" aria-label="Settings"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><circle cx="12" cy="12" r="3.5"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"></path></svg></a>
+  </nav>
+  <div class="main">
+    <header class="hdr">
+      <h1>Accreditation</h1>
+      <nav aria-label="Accreditation"><a href="V5.dc.html">Dashboard</a><a href="{{boardHref}}" aria-current="page">All Accreditation</a><a href="V2.dc.html">Create Cycle</a><a href="L0.dc.html">Publish</a><a href="#">Document Repository</a></nav>
+      <span class="sp"></span>
+      <label class="srch hide-sm"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg><input type="search" placeholder="Search" aria-label="Search accreditation"></label>
+        <button type="button" class="pill hide-md" aria-label="Cycle 2024–2025, current. Change cycle">2024–2025 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M6 9l6 6 6-6"></path></svg></button>
+      <button type="button" class="icb" aria-label="Help and Ask SPOL"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><circle cx="12" cy="12" r="9"></circle><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"></path></svg></button>
+      <button type="button" class="icb" aria-label="Notifications"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8M10 20a2 2 0 0 0 4 0"></path></svg></button>
+      <button type="button" class="av" aria-label="Jordan Reyes, account menu" aria-haspopup="true">JR</button>
+    </header>
+    <main id="main" tabindex="-1" class="body"><div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;"><div class="segf" role="group" aria-label="View"><a href="{{boardHref}}" style="display: inline-flex; align-items: center; padding: 0 10px; text-decoration: none; color: inherit;">Board</a><button type="button" aria-pressed="true">By standard</button><button type="button" aria-pressed="false">By role</button></div><span class="sel" style="height: 30px; border: 1px solid #c9d1da; border-radius: 6px; padding: 0 8px; font-size: 12px; display: inline-flex; align-items: center; gap: 6px;">SACSCOC-2018 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M6 9l6 6 6-6"></path></svg></span><span class="sel" style="height: 30px; border: 1px solid #c9d1da; border-radius: 6px; padding: 0 8px; font-size: 12px; display: inline-flex; align-items: center; gap: 6px;">Assigned standards <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M6 9l6 6 6-6"></path></svg></span></div><div class="aa"><nav class="tree" aria-label="Standards"><h4>Section 1 · Integrity<span>0 of 1 approved</span></h4><a href="#"><span class="bar" aria-hidden="true"><i class="f"></i><i></i><i></i></span><span style="display:block;">1.1 Integrity</span><span class="meta">Sent back from Publish · stage 2</span></a><h4>Section 2 · Mission<span>0 of 1 approved</span></h4><a href="#"><span class="bar" aria-hidden="true"><i class="f"></i><i></i><i></i></span><span style="display:block;">2.1 Institutional Mission</span><span class="meta">Sent back from Publish · stage 2</span></a><h4>Section 3 · Governance and Administration<span>1 of 3 approved</span></h4><a href="#"><span class="bar" aria-hidden="true"><i class="f"></i><i></i><i></i></span><span style="display:block;">3.1 Governing Board</span><span class="meta">Sent back from Publish · stage 2</span></a><a href="#"><span class="bar" aria-hidden="true"><i class="f"></i><i class="f"></i><i class="f"></i></span><span style="display:block;">3.2 Board Oversight</span><span class="meta">Approved</span></a><a href="#"><span class="bar" aria-hidden="true"><i></i><i></i><i></i></span><span style="display:block;">3.3 Administrative Staff</span><span class="meta">Draft · stage 1 · due 1 Sep</span></a><h4>Section 4 · Institutional Effectiveness<span>0 of 2 approved</span></h4><a href="#"><span class="bar" aria-hidden="true"><i class="f"></i><i></i><i></i></span><span style="display:block;">4.1 Institutional Planning</span><span class="meta">Sent back from Publish · stage 2</span></a><a href="#"><span class="bar" aria-hidden="true"><i></i><i></i><i></i></span><span style="display:block;">4.2 Assessment of Outcomes</span><span class="meta">Sent back from Publish · stage 1 · due 30 Oct</span></a><h4>Section 5 · Faculty<span>0 of 2 approved</span></h4><a href="#"><span class="bar" aria-hidden="true"><i class="f"></i><i></i><i></i></span><span style="display:block;">5.1 Faculty Qualifications</span><span class="meta">Sent back from Publish · stage 2</span></a><a href="#"><span class="bar" aria-hidden="true"><i class="f"></i><i></i><i></i></span><span style="display:block;">5.2 Faculty Evaluation</span><span class="meta">Sent back from Publish · stage 2</span></a><h4>Section 6 · Resources<span>1 of 3 approved</span></h4><a href="#"><span class="bar" aria-hidden="true"><i class="f"></i><i></i><i></i></span><span style="display:block;">6.1 Financial Resources</span><span class="meta">Sent back from Publish · stage 2</span></a><a href="#" aria-current="true"><span class="bar" aria-hidden="true"><i></i><i></i><i></i></span><span style="display:block;">6.2 Physical Resources</span><span class="meta">Sent back from Publish · stage 1 · due 30 Oct</span></a><a href="#"><span class="bar" aria-hidden="true"><i class="f"></i><i class="f"></i><i class="f"></i></span><span style="display:block;">6.3 Library and Learning Resources</span><span class="meta">Approved</span></a></nav><section class="stdp" aria-labelledby="sth"><div class="stdh"><div><h2 id="sth">6.2 · Physical Resources</h2><div class="meta" style="display: flex; gap: 10px; align-items: center; margin-top: 4px; flex-wrap: wrap;">Writers · Resources Working Group (you are a member) <span>Judgment: <span class="chip green">Compliance</span></span><span>Approval: {{status}}</span></div><div style="display: flex; gap: 8px; margin-top: 8px; align-items: center;"><span class="slots" role="group" aria-label="Text slot"><button type="button" aria-pressed="true">Narrative</button><button type="button" aria-pressed="false">SACSCOC-2018</button><button type="button" aria-pressed="false">Institutional</button></span></div></div><span class="sp"></span><button type="button" class="icb" aria-label="Download"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M12 4v12M6 11l6 6 6-6M4 20h16"></path></svg></button><sc-if value="{{notSub}}" hint-placeholder-val="{{true}}"><button type="button" class="btn s"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"></path></svg>Check out and edit</button></sc-if></div><sc-if value="{{isSub}}" hint-placeholder-val="{{false}}"><div class="okb2" role="status"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 12l5 5L20 7"></path></svg><span style="flex: 1 1 auto;">6.2 submitted at stage 1 · Paul Mensah notified</span><button type="button" class="btn t" style="height: 26px; font-size: 12px;" onClick="{{undo}}">Undo</button><a class="btn s" href="{{boardHref}}" style="height: 26px; font-size: 12px; display: inline-flex; align-items: center; text-decoration: none;">Back to the board</a></div></sc-if><sc-if value="{{notSub}}" hint-placeholder-val="{{true}}"><div class="pbf" role="group" aria-labelledby="pbfh"><h3 id="pbfh">Sent back from Publish · 17 Oct 2026 · 2 findings</h3><ul><li><sc-if value="{{f1Open}}" hint-placeholder-val="{{true}}"><span class="m" aria-hidden="true">!</span></sc-if><sc-if value="{{f1Done}}" hint-placeholder-val="{{false}}"><span class="m ok" aria-hidden="true">✓</span></sc-if><span><b>No documents attached</b><span class="meta">Evidence list · at least 1 expected for a Compliance judgment</span><sc-if value="{{f1Done}}" hint-placeholder-val="{{false}}"><span class="meta" style="color: #1f6b45;">Fixed · {{f1Line}}</span></sc-if></span><sc-if value="{{f1Open}}" hint-placeholder-val="{{true}}"><button type="button" class="btn s" style="height: 26px; font-size: 12px;" onClick="{{attachNow}}">Attach documents</button></sc-if><sc-if value="{{f1Done}}" hint-placeholder-val="{{false}}"><span></span></sc-if></li><li><span class="m mid" aria-hidden="true">–</span><span><b>Expected evidence count not set</b><span class="meta">Standard settings · set by the coordinator, Alex Carter</span></span><span></span></li></ul></div></sc-if><div class="apv" role="group" aria-label="Approval stages for 6.2"><div class="{{s1cls}}"><b><span class="sd cur" aria-hidden="true"></span>1 · Writing</b><span class="meta">{{s1line}}</span></div><div class="stg"><b><span class="sd" aria-hidden="true"></span>2 · Liaison review</b><span class="meta">Accreditation Liaison Office · after stage 1</span></div><div class="stg"><b><span class="sd rej" aria-hidden="true"></span>3 · Steering committee approval</b><span class="meta">Accreditation Steering Committee · rejected 14 Oct 2026</span></div></div><sc-if value="{{notSub}}" hint-placeholder-val="{{true}}"><div class="apvx"><sc-if value="{{hasOpen}}" hint-placeholder-val="{{true}}"><span>{{openLine}}</span></sc-if><span style="flex-grow: 1;"></span><button type="button" class="btn p" style="height: 30px; font-size: 12.5px;" onClick="{{submit}}">Submit for approval</button></div></sc-if><div class="ttabs" role="tablist"><button type="button" role="tab" aria-selected="{{tabInfo}}" onClick="{{goInfo}}">Info</button><button type="button" role="tab" aria-selected="{{tabResp}}" onClick="{{goResp}}">Response</button><button type="button" role="tab" aria-selected="{{tabAtt}}" onClick="{{goAtt}}">Attachments <span class="meta">{{attN}}</span></button><button type="button" role="tab" aria-selected="{{tabCm}}" onClick="{{goCm}}">Comments <span class="meta">1</span></button></div><sc-if value="{{isInfo}}" hint-placeholder-val="{{false}}"><div role="tabpanel"><dl class="kv2" style="display: grid; grid-template-columns: 180px minmax(0,1fr); gap: 6px 12px; font-size: 13px; margin: 8px 0;"><dt class="meta">Writing unit</dt><dd style="margin: 0;">Resources Working Group · manager Paul Mensah</dd><dt class="meta">Stage 1 due</dt><dd style="margin: 0;">30 Oct 2026</dd><dt class="meta">Expected evidence</dt><dd style="margin: 0;">Not set</dd></dl></div></sc-if><sc-if value="{{isResp}}" hint-placeholder-val="{{true}}"><div role="tabpanel"><div class="eyeb">Standard statement</div><blockquote>The institution ensures adequate physical facilities and resources, both on and off campus, that appropriately serve the needs of the institution's educational programs, support services, and other mission-related activities.</blockquote><div class="eyeb">Narrative response</div><div class="nar"><p>Westmoor University operates physical resources that serve the needs of its programmes, support services and mission-related activities. The main campus comprises 38 buildings on 212 acres, with 1.9 million gross square feet, 62 per cent of which has been renovated or built since 2010.</p><p>A ten-year facilities master plan, adopted in 2022, sets priorities for deferred maintenance, accessibility and the science building replacement that opened in August 2025. Capital projects are approved by the Board on the recommendation of the Finance and Audit Committee and reported against budget each quarter.</p><p>Safety and accessibility are reviewed annually by the Office of Facilities with the campus police and the disability services office. The 2025 review closed 41 of 46 findings carried from the prior year.</p></div><div class="eyeb">Evidentiary documents</div><sc-if value="{{hasDocs}}" hint-placeholder-val="{{false}}"><ul class="docl" aria-label="Evidence documents"><sc-for list="{{docs}}" as="d" hint-placeholder-count="2"><li><span class="ty {{d.ty}}">{{d.tyU}}</span><span style="min-width: 0; flex: 1 1 auto;"><span style="font-weight: 500;">{{d.n}}</span><span class="meta">{{d.m}}</span></span><sc-if value="{{notSub}}" hint-placeholder-val="{{true}}"><button type="button" class="btn t" style="height: 26px; font-size: 12px;" aria-label="{{d.lbl}}" onClick="{{d.rm}}">Remove</button></sc-if></li></sc-for></ul></sc-if><sc-if value="{{noDocs}}" hint-placeholder-val="{{true}}"><p class="empt">No documents attached.</p></sc-if><sc-if value="{{notSub}}" hint-placeholder-val="{{true}}"><div style="display: flex; gap: 8px;"><button type="button" class="btn s" aria-expanded="{{pickExp}}" onClick="{{togglePick}}">Add from Document Repository</button><button type="button" class="btn t">Upload document</button></div></sc-if><sc-if value="{{pickOpen}}" hint-placeholder-val="{{false}}"><ul class="docl pick" aria-label="Document Repository · Office of Facilities"><sc-for list="{{repo}}" as="r" hint-placeholder-count="3"><li><span class="ty {{r.ty}}">{{r.tyU}}</span><span style="min-width: 0; flex: 1 1 auto;"><span style="font-weight: 500;">{{r.n}}</span><span class="meta">{{r.m}}</span></span><sc-if value="{{r.off}}" hint-placeholder-val="{{true}}"><button type="button" class="btn s" style="height: 26px; font-size: 12px;" aria-label="{{r.lbl}}" onClick="{{r.add}}">Attach</button></sc-if><sc-if value="{{r.on}}" hint-placeholder-val="{{false}}"><span class="meta" style="color: #1f6b45;">Attached</span></sc-if></li></sc-for></ul></sc-if></div></sc-if><sc-if value="{{isAtt}}" hint-placeholder-val="{{false}}"><div role="tabpanel" style="display: flex; flex-direction: column; gap: 8px; margin-top: 8px;"><sc-if value="{{hasDocs}}" hint-placeholder-val="{{false}}"><ul class="docl" aria-label="Evidence documents"><sc-for list="{{docs}}" as="d" hint-placeholder-count="2"><li><span class="ty {{d.ty}}">{{d.tyU}}</span><span style="min-width: 0; flex: 1 1 auto;"><span style="font-weight: 500;">{{d.n}}</span><span class="meta">{{d.m}}</span></span><sc-if value="{{notSub}}" hint-placeholder-val="{{true}}"><button type="button" class="btn t" style="height: 26px; font-size: 12px;" aria-label="{{d.lbl}}" onClick="{{d.rm}}">Remove</button></sc-if></li></sc-for></ul></sc-if><sc-if value="{{noDocs}}" hint-placeholder-val="{{true}}"><p class="empt">No documents attached.</p></sc-if><sc-if value="{{notSub}}" hint-placeholder-val="{{true}}"><div style="display: flex; gap: 8px;"><button type="button" class="btn s" aria-expanded="{{pickExp}}" onClick="{{togglePick}}">Add from Document Repository</button><button type="button" class="btn t">Upload document</button></div></sc-if><sc-if value="{{pickOpen}}" hint-placeholder-val="{{false}}"><ul class="docl pick" aria-label="Document Repository · Office of Facilities"><sc-for list="{{repo}}" as="r" hint-placeholder-count="3"><li><span class="ty {{r.ty}}">{{r.tyU}}</span><span style="min-width: 0; flex: 1 1 auto;"><span style="font-weight: 500;">{{r.n}}</span><span class="meta">{{r.m}}</span></span><sc-if value="{{r.off}}" hint-placeholder-val="{{true}}"><button type="button" class="btn s" style="height: 26px; font-size: 12px;" aria-label="{{r.lbl}}" onClick="{{r.add}}">Attach</button></sc-if><sc-if value="{{r.on}}" hint-placeholder-val="{{false}}"><span class="meta" style="color: #1f6b45;">Attached</span></sc-if></li></sc-for></ul></sc-if></div></sc-if><sc-if value="{{isCm}}" hint-placeholder-val="{{false}}"><div role="tabpanel" style="margin-top: 8px;"><div class="docl" style="max-width: 760px;"><li style="display: block;"><b>Alex Carter</b> <span class="meta" style="display: inline;">Publish · readiness check · 17 Oct 2026, with the send back · to stage 1, the writers</span><p style="margin: 6px 0 0;">Readiness check, 16 Oct 2026 · 6.2 Physical Resources: expected evidence count not set (standard settings); no documents attached (evidence list), at least 1 expected for a Compliance judgment. Please address these and send it on through approval.</p><div style="margin-top: 8px;"><button type="button" class="btn s" style="height: 26px; font-size: 12px;">Resolve</button></div></li></div></div></sc-if></section></div></main>
+    
+  </div>
+</div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1000}}'>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = Object.assign({ av: false, ver: false, rowMenu: -1 }, { att: {}, pick: false, tab: 'resp', sub: false }); }
+  renderVals(){
+    var self = this, st = this.state;
+    var base = {
+      avOpen: st.av, toggleAv: function(){ self.setState({ av: !st.av, ver: false, rowMenu: -1 }); },
+      verOpen: st.ver, toggleVer: function(){ self.setState({ ver: !st.ver, av: false, rowMenu: -1 }); }
+    };
+    
+    var DOCS = [ ['pdf', 'Facilities Master Plan 2022–2032.pdf', '14 Mar 2022 · 6.2 MB'], ['pdf', 'Capital projects report, Q3 2026.pdf', '8 Oct 2026 · 412 KB'], ['xls', 'Safety and accessibility review 2025.xlsx', '20 Jan 2026 · 88 KB'] ];
+    var att = st.att || {}, sub = !!st.sub, tab = st.tab || 'resp';
+    var on = DOCS.filter(function(d, i){ return att[i]; }), n = on.length;
+    function setAtt(i, v){ var a = Object.assign({}, att); if (v) a[i] = 1; else delete a[i]; self.setState({ att: a }); }
+    Object.assign(base, {
+      docs: on.map(function(d){ var i = DOCS.indexOf(d); return { ty: d[0], tyU: d[0].toUpperCase(), n: d[1], m: d[2], rm: function(){ setAtt(i, false); }, lbl: 'Remove ' + d[1] }; }),
+      hasDocs: n > 0, noDocs: n === 0, attN: String(n),
+      pickOpen: !!st.pick && !sub, togglePick: function(){ self.setState({ pick: !st.pick }); }, pickExp: st.pick ? 'true' : 'false',
+      repo: DOCS.map(function(d, i){ return { ty: d[0], tyU: d[0].toUpperCase(), n: d[1], m: d[2], on: !!att[i], off: !att[i], add: function(){ setAtt(i, true); }, lbl: 'Attach ' + d[1] }; }),
+      f1Open: n === 0, f1Done: n > 0, f1Line: n === 1 ? '1 document attached' : n + ' documents attached',
+      tabResp: tab === 'resp' ? 'true' : 'false', tabAtt: tab === 'att' ? 'true' : 'false', tabCm: tab === 'cm' ? 'true' : 'false', tabInfo: tab === 'info' ? 'true' : 'false',
+      isResp: tab === 'resp', isAtt: tab === 'att', isCm: tab === 'cm', isInfo: tab === 'info',
+      goResp: function(){ self.setState({ tab: 'resp' }); }, goAtt: function(){ self.setState({ tab: 'att' }); }, goCm: function(){ self.setState({ tab: 'cm' }); }, goInfo: function(){ self.setState({ tab: 'info' }); },
+      attachNow: function(){ self.setState({ tab: 'att', pick: true }); },
+      notSub: !sub, isSub: sub,
+      status: sub ? 'Submitted · awaiting stage 1 approval · 0 of 3 stages approved' : 'Sent back from Publish · back at stage 1 · 0 of 3 stages approved',
+      s1cls: 'stg cur', s1line: sub ? 'Resources Working Group · submitted 17 Oct 2026 · Paul Mensah approves stage 1' : 'Resources Working Group · sent back from Publish 17 Oct 2026 · due 30 Oct',
+      openLine: n === 0 ? '1 finding still open for you: no documents attached.' : '', hasOpen: n === 0 && !sub,
+      submit: function(){ self.setState({ sub: true, pick: false }); }, undo: function(){ self.setState({ sub: false }); },
+      boardHref: sub ? (n ? 'BX3.dc.html' : 'BX3b.dc.html') : 'BX2.dc.html'
+    });
+
+    return base;
+  }
+}
+</script>
+</body>
+</html>

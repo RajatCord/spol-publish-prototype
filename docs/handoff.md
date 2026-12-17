@@ -36,7 +36,7 @@ The functional specification for the polished Publish workflow, as prototyped. I
 #### Reference set
 
 1. **This page**: the functional specification.
-2. **Prototype** (interactive, 47 screens plus sizes, including the existing SPOL workflow before Publish): [live site](https://rajatcord.github.io/spol-publish-prototype/) · [canvas](../index.html).
+2. **Prototype** (interactive, 49 screens plus sizes, including the existing SPOL workflow before Publish): [live site](https://rajatcord.github.io/spol-publish-prototype/) · [canvas](../index.html).
 3. **Flows**, every path screen by screen: [flows](flows.html).
 4. **How AI readiness works**, the user-facing dossier that also ships as the in-product help panel: [dossier](dossier.html).
 5. **The readiness checks** (the thirteen free checks, one by one, with severity and the score) and **The AI checks** (the five AI checks, findings, decisions, cost): [readiness checks](readiness-checks.html) · [AI checks](ai-checks.html).
@@ -131,13 +131,13 @@ The prototype follows one cycle of one accreditor (12 standards, 5 planning unit
 | 1 · Set up the cycle | Coordinator (source admin) | V1 source · V2 plan the cycle · BS board on day one, every standard in Writing · B3 assign in bulk · V3 planning units on one standard | "Create cycle" at the end of V2 opens the board. Writing units carry over from the last cycle. |
 | 2 · Write | A writer, member of a writing unit | BW the writer's board, "Waiting on me", one standard returned from stage 2 · W0–W5 the standard page, edit, AI review and fix · BW2 the board after Submit | "Open the standard" in the board drawer. "Submit for approval" returns to the board with the card in Submitted and the stage 1 manager notified. |
 | 3 · Approve | Coordinator, then each stage's manager | B0 the coordinator's board with the bottleneck and reminders · B1 the stage 2 manager's "Waiting on me" · B2 approve or reject in the drawer · V4 approval history | Approve moves the card on one stage; reject moves it back one stage (from stage 2 that is Writing). The approval history (V4) opens from the drawer of 2.1. |
-| 4 · Publish | Coordinator | BP the board before publishing, approved and final-ready counts · Publish landing, steps 1–4, published · BX and BX2 the board after a send back | "Open Publish" on the board, shown to the coordinator. After "Send all back" in step 2, "See them on the board" opens BX; "Back to Publish" returns to step 2. |
+| 4 · Publish | Coordinator | BP the board before publishing, approved and final-ready counts · Publish landing, steps 1–4, published · BX and BX2 the board after a send back · W62 a sent-back standard, as its writer sees it · BX3 the board after the writer resubmits | "Open Publish" on the board, shown to the coordinator. After "Send all back" in step 2, "See them on the board" opens BX; "Back to Publish" returns to step 2. |
 
-### When Publish sends standards back (BX, BX2)
+### When Publish sends standards back (BX, BX2, W62, BX3)
 
 - Each standard goes back one approval stage, as Reject does. An approved standard goes to the stage before the last, as a reject at the last stage would; a standard still in approval goes back one stage (from stage 2 to Writing).
 - The card shows "Sent back from Publish" until someone acts on it, and the "Returned" filter includes it. The drawer lists the Publish findings under Signals until the standard is approved again, and the send back, with who sent it and when, under History, after any earlier rejection. Once the standard is approved again, the mark and the findings leave the card; History keeps the send back.
-- For the writers of a standard sent back to Writing, it appears under "Waiting on me" with "Your turn"; they fix and submit as for any other draft.
+- For the writers of a standard sent back to Writing, it appears under "Waiting on me" with "Your turn". "Open the standard" in the drawer opens its page, which lists the Publish findings above the approval stages. Each finding shows who fixes it: the writer attaches documents (from the Document Repository or by upload) and the finding shows as fixed; the expected evidence count is shown as set by the coordinator. The writer can submit with findings still open; the page says how many are open next to Submit. After Submit the board shows the card in Submitted with the stage 1 manager notified, and the writer can undo the submit.
 - A send back gives each standard a new due date at its stage (in the prototype, 24 Oct for stage 2, 30 Oct for stage 3 and 30 Oct for Writing, including a standard that stage 2 then rejects to the writers). Without one, a returned card shows as past due from the start. Who sets it and the default are to confirm.
 - The pace forecast counts approvals made in the last 14 days, including approvals a send back later undid, so a send back does not read as a stalled cycle; the time strip says how many were sent back that day. To confirm.
 - Standards left out of the draft come back into Publish when they are approved again; Publish marks its readiness run out of date until it runs again.

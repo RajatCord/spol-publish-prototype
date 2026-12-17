@@ -366,7 +366,8 @@ class Component extends DCLogic {
       var single = D.col === 'w' && role === 'um';
       var un = undoOf(D.c);
       var dstart = (st.day === 'start');
-      Object.assign(base, { dL1: dstart ? 'V3.dc.html' : 'W0.dc.html', dL1t: dstart ? 'Planning units' : 'Open the standard', dHasL1: dstart || D.c === '2.1', dHasL2: !dstart && D.c === '2.1',
+      var PG = st.day === 'oct16x' ? (mv[D.c] ? {} : { '6.2': 'W62.dc.html' }) : { '2.1': 'W0.dc.html' };
+      Object.assign(base, { dL1: dstart ? 'V3.dc.html' : (PG[D.c] || ''), dL1t: dstart ? 'Planning units' : 'Open the standard', dHasL1: dstart || !!PG[D.c], dHasL2: (st.day || 'oct6') === 'oct6' && D.c === '2.1',
         dOpen: true, dTitle: D.c + ' · ' + D.n, dUnit: 'Writing unit: ' + UNITS[D.u][0] + ' · manager ' + UNITS[D.u][1], dStatus: STAT[D.col],
         dDue: D.due ? ('Due ' + D.due + (D.late ? ' · past due' : '') + (D.col === 'w' ? '' : ' · held ' + D.since + ' days at this stage')) : '', dHasDue: !!D.due,
         dSig: sigs.map(function(t){ return { t: t }; }), dHasSig: sigs.length > 0, dHist: hist.map(function(t){ return { t: t }; }), dHasHist: hist.length > 0,
