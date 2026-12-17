@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>All Accreditation · Standards board</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Poppins:wght@500;600&family=Source+Serif+4:wght@400;600&display=swap">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#0b4f9c}a:hover{color:#083a73}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:2px solid #0b4f9c;outline-offset:2px}
+.rail :focus-visible,.btn.p:focus-visible{outline:2px solid #ffffff;box-shadow:0 0 0 4px #0b4f9c}
+.skip{position:absolute;left:8px;top:-60px;background:#fff;color:#0b2d4a;padding:10px 14px;border-radius:6px;font-size:14px;z-index:10}.skip:focus{top:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.app{container-type:inline-size;font-family:'IBM Plex Sans','Segoe UI',system-ui,sans-serif;color:#15202b;background:#fff;min-height:100vh;font-size:13px;line-height:20px}
+.shell{display:flex;align-items:stretch;min-height:100vh}
+.rail{flex:0 0 56px;background:#0b2d4a;display:flex;flex-direction:column;align-items:center;gap:6px;padding-block:12px}
+.rail a{color:#b7c6d6;display:flex;padding:8px;border-radius:8px}.rail a:hover{color:#fff;background:#163c5e}.rail a[aria-current="page"]{color:#fff;background:#1b4a72}
+.logo{width:32px;height:32px;border-radius:8px;background:#fff;color:#0b2d4a;font:600 9px/1 Poppins,sans-serif;letter-spacing:.04em;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
+.main{flex:1 1 auto;min-width:0;display:flex;flex-direction:column}
+.hdr{display:flex;align-items:center;gap:4px;padding:0 20px;height:48px;border-bottom:1px solid #e6e9ee;box-sizing:border-box}
+.hdr h1{margin:0 20px 0 0;font:600 15px/20px Poppins,sans-serif;color:#15202b}
+.hdr nav{display:flex;gap:2px;align-self:stretch;align-items:stretch;overflow-x:auto}
+.hdr nav a{display:inline-flex;align-items:center;padding:0 10px;color:#5f6b7a;text-decoration:none;font-weight:500;border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap}
+.hdr nav a:hover{color:#15202b}.hdr nav a[aria-current="page"]{color:#0b2d4a;border-bottom-color:#0b2d4a}
+.hdr .sp{flex-grow:1}
+.srch{display:flex;align-items:center;gap:6px;border:1px solid #d7dde5;border-radius:6px;height:30px;padding:0 8px;color:#6b7784;min-width:0;background:#fff}
+.srch input{border:0;outline:0;font:inherit;color:#15202b;background:transparent;width:150px;min-width:0}
+.icb{border:0;background:transparent;width:32px;height:32px;border-radius:6px;color:#5f6b7a;display:inline-flex;align-items:center;justify-content:center}.icb:hover{background:#f1f3f6;color:#15202b}
+.av{width:28px;height:28px;border-radius:50%;background:#0b2d4a;color:#fff;font-size:11px;font-weight:600;display:inline-flex;align-items:center;justify-content:center;border:0;margin-left:4px}
+.pill{border:1px solid #d7dde5;background:#fff;border-radius:6px;height:30px;padding:0 10px;font-size:13px;color:#15202b;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.wz{display:flex;align-items:center;gap:16px;padding:0 20px;height:44px;border-bottom:1px solid #e6e9ee;box-sizing:border-box;background:#fafbfc}
+.crumb{display:inline-flex;align-items:center;gap:6px;color:#5f6b7a;white-space:nowrap;min-width:0}
+.crumb a{color:#5f6b7a;text-decoration:none}.crumb a:hover{color:#15202b}
+.crumb b{color:#15202b;font-weight:600}
+.stp{display:flex;align-items:center;gap:4px;list-style:none;margin:0 0 0 auto;padding:0;overflow-x:auto}
+.stp li{display:inline-flex;align-items:center;gap:6px;color:#5f6b7a;white-space:nowrap;padding:4px 8px;border-radius:6px}
+.stp li .n{width:18px;height:18px;border-radius:50%;border:1.5px solid #9aa6b3;display:inline-flex;align-items:center;justify-content:center;font-size:11px;font-weight:600;box-sizing:border-box}
+.stp li[aria-current="step"]{color:#0b2d4a;font-weight:600;background:#e8eef5}.stp li[aria-current="step"] .n{background:#0b2d4a;border-color:#0b2d4a;color:#fff}
+.stp li.done .n{background:#1f7a4d;border-color:#1f7a4d;color:#fff}.stp li.done a{color:#5f6b7a;text-decoration:none}.stp li.done a:hover{color:#15202b}
+.stp .sep{color:#c4ccd5}
+.chip{display:inline-flex;align-items:center;gap:6px;height:20px;padding:0 8px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:.02em;white-space:nowrap;text-transform:uppercase}
+.chip.blue{background:#e8eef5;color:#0b2d4a}.chip.amber{background:#fdf3e2;color:#8a4b00}.chip.green{background:#e4f3ea;color:#1f6b45}.chip.grey{background:#eef1f4;color:#5f6b7a}.chip.red{background:#fdecea;color:#a1261a}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#1f7a4d;flex:0 0 7px}.dot.warn{background:#a86f00}.dot.todo{background:transparent;border:1.5px solid #9aa6b3;box-sizing:border-box}.dot.blue{background:#0b4f9c}.dot.red{background:#c0392b}
+.st{display:inline-flex;align-items:center;gap:7px;font-size:12px;color:#5f6b7a;white-space:nowrap}.st.hot{color:#8a4b00}
+.body{padding:20px 24px 28px;display:flex;flex-direction:column;gap:20px;max-width:1480px;box-sizing:border-box;width:100%}
+.ph{display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.ph h2{margin:0;font:600 20px/28px Poppins,sans-serif;color:#15202b}
+.ph p{margin:2px 0 0;color:#5f6b7a;max-width:70ch}
+.ph .sp{flex-grow:1}
+.h3{display:flex;align-items:baseline;gap:10px;padding-bottom:6px;border-bottom:1px solid #e6e9ee}
+.h3 h3{margin:0;font:600 14px/20px Poppins,sans-serif}
+.h3 .m{color:#5f6b7a;font-size:12px}.h3 .sp{flex-grow:1}
+.eyebrow{font-size:11px;line-height:16px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#5f6b7a}
+.meta{font-size:12px;line-height:16px;color:#5f6b7a}
+.note{font-size:12px;line-height:16px;color:#5f6b7a;margin:0}
+.btn{border:1px solid transparent;border-radius:6px;height:32px;padding:0 12px;font-size:13px;font-weight:500;display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;box-sizing:border-box;white-space:nowrap;background:#fff;color:#15202b}
+.btn.p{background:#0b2d4a;color:#fff}.btn.p:hover{background:#0a2540;color:#fff}
+.btn.s{border-color:#8a95a1;color:#15202b}.btn.s:hover{background:#f1f3f6}
+.btn.t{color:#0b4f9c;padding:0 6px}.btn.t:hover{text-decoration:underline}
+.btn.d{background:#a1261a;color:#fff}
+.btn[aria-disabled="true"]{background:#e6e9ee;color:#7b8794;border-color:transparent;cursor:not-allowed}
+.btn.s[aria-disabled="true"]{background:#fff;color:#9aa6b3;border-color:#e6e9ee}
+.btn.w{width:100%}
+.ctl{height:32px;border:1px solid #8a95a1;border-radius:6px;padding:0 10px;font:400 13px/20px 'IBM Plex Sans',system-ui,sans-serif;color:#15202b;background:#fff;box-sizing:border-box;width:100%;min-width:0}
+.ctl:hover{border-color:#9aa6b3}.ctl[readonly]{background:#f6f8fa;color:#3d4955}
+.selw{position:relative;display:block}.selw select{appearance:none;-webkit-appearance:none;padding-right:30px}
+.selw svg{position:absolute;right:9px;top:50%;transform:translateY(-50%);pointer-events:none;color:#5f6b7a}
+.lbl{font-size:12px;line-height:16px;font-weight:500;color:#3d4955;display:block;margin-bottom:4px}
+.segf{display:inline-flex;border:1px solid #8a95a1;border-radius:6px;overflow:hidden;height:30px;background:#fff}
+.segf button{border:0;background:transparent;padding:0 10px;font-size:12px;font-weight:500;color:#3d4955;border-left:1px solid #e6e9ee;display:inline-flex;align-items:center;gap:6px}
+.segf button:first-child{border-left:0}.segf button[aria-pressed="true"]{background:#0b2d4a;color:#fff}
+.segf .n{opacity:.75;font-weight:400}
+.cb{width:16px;height:16px;border:1.5px solid #9aa6b3;border-radius:4px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;background:#fff;color:#fff;flex:0 0 16px}
+.cb.on{background:#0b2d4a;border-color:#0b2d4a}.cb.mix{background:#0b2d4a;border-color:#0b2d4a}
+.cbb{border:0;background:transparent;padding:0;display:inline-flex;width:28px;height:28px;align-items:center;justify-content:center;border-radius:6px}
+.cbb:hover .cb{border-color:#0b2d4a}
+.rd{width:15px;height:15px;border-radius:50%;border:1.5px solid #9aa6b3;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;flex:0 0 15px;background:#fff}
+.rd[aria-checked="true"],[aria-checked="true"]>.rd{border-color:#0b2d4a}.rd[aria-checked="true"] i,[aria-checked="true"]>.rd i{display:block;width:7px;height:7px;border-radius:50%;background:#0b2d4a}
+.rad{display:flex;flex-direction:column;gap:6px}
+.rad button{display:grid;grid-template-columns:15px minmax(0,1fr);column-gap:10px;align-items:start;text-align:left;border:0;background:transparent;padding:3px 0;font-size:13px;color:#15202b;width:100%}
+.rad .rd{margin-top:3px}.rad .h{display:block;font-size:12px;line-height:16px;color:#5f6b7a}
+.tgl{width:32px;height:18px;border-radius:99px;border:0;background:#c9d1da;position:relative;padding:0;flex:0 0 32px}.tgl[aria-checked="true"]{background:#0b2d4a}.tgl i{position:absolute;top:2px;left:2px;width:14px;height:14px;border-radius:50%;background:#fff}.tgl[aria-checked="true"] i{left:16px}
+.al{border-radius:6px;padding:8px 12px;font-size:12px;line-height:18px;display:flex;gap:8px;align-items:flex-start}
+.al.ok{background:#e4f3ea;color:#1f5e3d}.al.warn{background:#fdf3e2;color:#5c3b00}.al.info{background:#eef3f9;color:#0b2d4a}
+.ft{position:sticky;bottom:0;background:#fff;border-top:1px solid #e6e9ee;padding:10px 24px;display:flex;align-items:center;gap:10px;z-index:3}
+.ft .sp{flex-grow:1}.ft .why{font-size:12px;color:#5f6b7a}
+.row{display:grid;align-items:center;column-gap:16px;padding:0 12px;min-height:44px;border-bottom:1px solid #eceff3;position:relative}
+.row:hover{background:#f7f9fb}
+.row .tt{font-weight:600;color:#15202b;text-decoration:none}.row .tt:hover{color:#0b4f9c}.row .tt::after{content:"";position:absolute;inset:0}
+.row .ab{position:relative;z-index:1}
+.hrow{display:grid;column-gap:16px;padding:0 12px;height:32px;align-items:center;font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#5f6b7a;border-bottom:1px solid #e6e9ee}
+.kv{display:grid;grid-template-columns:120px minmax(0,1fr);row-gap:6px;column-gap:12px;font-size:13px}.kv dt{color:#5f6b7a;margin:0}.kv dd{margin:0}
+.thumb{width:36px;height:46px;border-radius:2px;background:#fff;border:1px solid #c9d1da;position:relative;overflow:hidden;flex:0 0 36px;box-sizing:border-box}
+.thumb i{position:absolute;left:6px;right:6px;height:2px;background:#dfe4ea}.thumb b{position:absolute;left:6px;right:12px;top:6px;height:3px;background:#0b2d4a}
+.thumb .tag{position:absolute;left:0;right:0;bottom:0;background:#0b2d4a;color:#fff;font-size:7px;line-height:10px;font-weight:600;text-align:center;letter-spacing:.04em}
+.thumb.lg{width:64px;height:84px;flex-basis:64px}
+::placeholder{color:#5f6b7a;opacity:1}
+.srch{border-color:#8a95a1}.srch:focus-within{outline:2px solid #0b4f9c;outline-offset:2px}
+.cb,.rd{border-color:#6b7784}
+.tgl{width:34px;height:20px;flex:0 0 34px;background:#fff;border:1.5px solid #6b7784;box-sizing:border-box;cursor:pointer}.tgl i{top:50%;left:2px;width:13px;height:13px;transform:translateY(-50%);background:#6b7784;transition:left .12s}.tgl[aria-checked="true"]{background:#0b2d4a;border-color:#0b2d4a}.tgl[aria-checked="true"] i{left:16px;background:#fff}
+.segf button[aria-checked="true"]{background:#0b2d4a;color:#fff}
+.rail a[aria-current="page"]{box-shadow:inset 3px 0 0 #fff}
+.btn.p[aria-disabled="true"]{color:#5f6b7a}
+.ph p{max-width:64ch}
+.rad label{display:grid;grid-template-columns:15px minmax(0,1fr);column-gap:10px;align-items:start;text-align:left;padding:3px 0;font-size:13px;color:#15202b;width:100%;cursor:pointer;position:relative}
+.rad input,.rbl input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+.rad input:checked+.rd,.rbl input:checked+.rd{border-color:#0b2d4a}.rad input:checked+.rd i,.rbl input:checked+.rd i{display:block;width:7px;height:7px;border-radius:50%;background:#0b2d4a}
+.rad input:focus-visible+.rd,.rbl input:focus-visible+.rd{outline:2px solid #0b4f9c;outline-offset:2px}
+.rbl{display:inline-flex;position:relative;width:28px;height:28px;align-items:center;justify-content:center;cursor:pointer}
+.btn.danger{color:#a1261a;border-color:#a1261a}
+@container (max-width: 1100px){ .hide-md{display:none!important} .wz{height:auto;flex-wrap:wrap;padding-block:6px;row-gap:4px} .stp{margin-left:0;flex-basis:100%} }
+@container (max-width: 640px){ .rail{display:none} .hdr{padding:0 12px} .hdr nav a{padding:0 8px} .hdr h1{margin-right:8px} .body{padding:16px} .ft{padding:10px 16px;flex-wrap:wrap} .ft .btn.p{width:100%;order:9} .stp li span.lb{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap} .stp li[aria-current="step"] span.lb{display:inline} .btn,.ctl{height:40px} .hide-sm{display:none!important} .row{grid-template-columns:minmax(0,1fr)!important;row-gap:4px;padding:10px 12px} .hrow{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)} }
+@container (min-width: 2200px){ .shell{zoom:1.15} }
+@container (min-width: 2800px){ .shell{zoom:1.35} }
+
+
+.sbw{display:flex;flex-direction:column;gap:12px}
+.sbh{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap}.sbh h2{margin:0;font:600 22px/28px Poppins,sans-serif}.sbh p{margin:4px 0 0;color:#3d4955;font-size:13.5px;line-height:20px;max-width:92ch}
+.sbbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.sbbar .grp{display:inline-flex;border:1px solid #c9d1da;border-radius:6px;overflow:hidden}.sbbar .grp button{border:0;border-right:1px solid #c9d1da;background:#fff;height:30px;padding:0 12px;font:500 12.5px/1 'IBM Plex Sans',system-ui,sans-serif;color:#3d4955;cursor:pointer}.sbbar .grp button:last-child{border-right:0}.sbbar .grp button[aria-pressed="true"]{background:#0b2d4a;color:#fff}
+.sbbar .lbl2{font:600 11px/16px 'IBM Plex Sans',system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:#5f6b7a}
+.qf{height:30px;border:1px solid #c9d1da;border-radius:6px;background:#fff;padding:0 10px;font:500 12.5px/1 'IBM Plex Sans',system-ui,sans-serif;color:#15202b;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.qf[aria-pressed="true"]{background:#e8eef5;border-color:#0b2d4a;font-weight:600}.qf .n{font-weight:600;color:#5f6b7a}
+.who{display:flex;gap:6px;flex-wrap:wrap}.who button{border:1px solid #c9d1da;background:#fff;border-radius:16px;height:28px;padding:0 10px;font:500 12px/1 'IBM Plex Sans',system-ui,sans-serif;color:#3d4955;cursor:pointer}.who button[aria-pressed="true"]{background:#0b2d4a;color:#fff;border-color:#0b2d4a}
+.ins{display:flex;align-items:center;gap:10px;padding:10px 14px;border:1px solid #f0d9a0;background:#fdf3e2;border-radius:8px;font-size:13px;line-height:19px;color:#5c3a00;flex-wrap:wrap}.ins b{color:#3d2700}.ins .sp{flex-grow:1}
+.okb{display:flex;align-items:center;gap:10px;padding:8px 14px;border:1px solid #bfe3cc;background:#e4f3ea;border-radius:8px;font-size:13px}
+.brd{border:1px solid #e6e9ee;border-radius:8px;background:#fff;overflow-x:auto}
+.cols{display:grid;grid-template-columns:repeat(5,minmax(190px,1fr));gap:8px;padding:8px;min-width:1000px}
+.ch{background:#f3f5f8;border-radius:6px;padding:8px 10px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.ch .t{display:flex;align-items:center;gap:6px;font:600 11.5px/16px 'IBM Plex Sans',system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:#3d4955}
+.ch .t .c{margin-left:auto;min-width:22px;padding:0 6px;white-space:nowrap;flex:0 0 auto;text-transform:none;box-sizing:border-box;height:20px;border-radius:10px;background:#fff;border:1px solid #d7dde5;font-size:11.5px;display:inline-flex;align-items:center;justify-content:center;letter-spacing:0}
+.ch .s{font-size:12px;color:#5f6b7a;line-height:16px}
+.ch .hl{font-size:11.5px;line-height:16px;color:#3d4955}.ch .hl.bad{color:#a1261a;font-weight:600}
+.ch.hot{background:#fdecea}
+.lane{border-top:1px solid #e6e9ee;min-width:1000px}
+.lh{display:flex;align-items:center;gap:10px;padding:10px 14px 4px;font-size:13px;flex-wrap:wrap}
+.lh button{border:0;background:none;padding:0;display:inline-flex;align-items:center;gap:6px;font:600 13.5px/18px 'IBM Plex Sans',system-ui,sans-serif;color:#15202b;cursor:pointer}
+.lh .m{color:#5f6b7a;font-size:12.5px}.lh .late{color:#a1261a;font-weight:600;font-size:12.5px}
+.lh .pg{display:inline-flex;gap:2px}.lh .pg i{width:14px;height:6px;border-radius:3px;background:#dfe4ea}.lh .pg i.f{background:#1f6b45}
+.lb{display:grid;grid-template-columns:repeat(5,minmax(190px,1fr));gap:8px;padding:4px 8px 10px}
+.cell{min-width:0;background:#f6f7f9;border-radius:6px;min-height:64px;padding:6px;display:flex;flex-direction:column;gap:6px}
+.card{box-sizing:border-box;min-width:0;background:#fff;border:1px solid #d7dde5;border-radius:6px;padding:8px 10px;display:flex;flex-direction:column;gap:6px;cursor:pointer;text-align:left;font:inherit;color:inherit;width:100%}
+.card:hover{border-color:#0b2d4a}.card[aria-current="true"]{border-color:#0b2d4a;box-shadow:0 0 0 2px #bcd0e6}
+.card .k{font:500 11.5px/14px 'IBM Plex Mono',monospace;color:#5f6b7a;display:flex;align-items:center;gap:6px}
+.card .k input{margin:0}
+.card .n{font-size:13px;line-height:18px;font-weight:500}
+.card .lz{display:flex;gap:4px;flex-wrap:wrap}
+.z{display:inline-flex;align-items:center;min-height:18px;padding:2px 6px;box-sizing:border-box;line-height:1.15;border-radius:4px;font:700 10px/1 'IBM Plex Sans',system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;border:1px solid transparent}
+.z.ev{color:#7a4b00;border-color:#f0d9a0;background:#fdf3e2}.z.cm{color:#3d4955;border-color:#d7dde5;background:#f3f5f8}.z.rt{color:#a1261a;border-color:#f3c1bb;background:#fdecea}.z.jd{color:#5b3a8a;border-color:#d9cdf0;background:#f4f0fb}.z.mv{color:#1f6b45;border-color:#bfe3cc;background:#e4f3ea}
+.card .f{display:flex;align-items:center;gap:6px;font-size:11.5px;color:#5f6b7a}.card .f .due.late{color:#a1261a;font-weight:600}.card .f .u{margin-left:auto;height:20px;padding:0 6px;border-radius:10px;background:#eef1f4;color:#3d4955;font-weight:600;display:inline-flex;align-items:center}
+.drw2{position:fixed;top:0;right:0;bottom:0;width:440px;max-width:100%;background:#fff;border-left:1px solid #d7dde5;box-shadow:-12px 0 32px rgba(21,32,43,.14);z-index:20;display:flex;flex-direction:column}
+.drw2 .dh{padding:16px 18px 10px;border-bottom:1px solid #e6e9ee;display:flex;gap:10px;align-items:flex-start}.drw2 .dh h3{margin:0;font:600 16px/22px Poppins,sans-serif}
+.drw2 .db{padding:14px 18px;display:flex;flex-direction:column;gap:12px;overflow:auto;font-size:13px;line-height:19px}
+.drw2 .db h4{margin:0;font:600 11px/16px 'IBM Plex Sans',system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:#5f6b7a}
+.chn{display:flex;flex-direction:column;gap:6px}.chn div{display:flex;gap:8px;align-items:flex-start}.chn .meta{display:block}
+.sd{width:11px;height:11px;border-radius:50%;display:inline-block;border:1.5px solid #8a95a1;flex:0 0 11px;box-sizing:border-box;margin-top:4px}.sd.ok{background:#1f6b45;border-color:#1f6b45}.sd.cur{background:#a86f00;border-color:#a86f00}.sd.rej{background:#a1261a;border-color:#a1261a}
+.acts2{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.bulk{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 14px;border:1px solid #0b2d4a;background:#e8eef5;border-radius:8px;font-size:13px}
+.bulk select,.bulk input{height:30px;border:1px solid #c9d1da;border-radius:6px;padding:0 8px;font:inherit;background:#fff}
+.newl{font-size:12px;color:#5f6b7a;line-height:17px}.newl b{color:#15202b}
+.withd{margin-right:452px}.withd .cols,.withd .lane{min-width:0}.withd .cols,.withd .lb{grid-template-columns:repeat(5,minmax(0,1fr))}.card .f{flex-wrap:wrap}
+.card .tick.off{background:#fff;border:1.5px solid #8a95a1;color:transparent;box-sizing:border-box}
+.card .f .age.stale{color:#a1261a;font-weight:600}
+.tts{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:10px 14px;border:1px solid #d7dde5;border-radius:8px;background:#f6f8fb;font-size:13px;line-height:19px}.tts .big{font:600 20px/24px Poppins,sans-serif;color:#0b2d4a}.tts .risk{color:#a1261a;font-weight:600}.tts .okk{color:#1f6b45;font-weight:600}
+.ins .row{display:flex;align-items:center;gap:10px;width:100%;flex-wrap:wrap}
+.sigl{font-size:12.5px;color:#7a4b00;background:#fdf3e2;border:1px solid #f0d9a0;border-radius:6px;padding:6px 10px}
+.usel{height:28px;border:1px solid #c9d1da;border-radius:6px;font:inherit;font-size:12px;padding:0 6px;background:#fff}
+.card[aria-pressed="true"]{border-color:#0b2d4a;background:#e8eef5}
+.card .tick{display:inline-flex;width:14px;height:14px;border-radius:3px;background:#0b2d4a;color:#fff;font-size:10px;align-items:center;justify-content:center}
+.card .f .age{color:#5f6b7a}
+.emp{margin:0;padding:24px;color:#5f6b7a;font-size:13px}
+.srch2{display:inline-flex;align-items:center;gap:6px;height:30px;border:1px solid #c9d1da;border-radius:6px;padding:0 8px;background:#fff}.srch2 input{border:0;outline:0;font:inherit;font-size:12.5px;width:210px}
+.grp2{display:inline-flex;border:1px solid #c9d1da;border-radius:6px;overflow:hidden;height:34px}.grp2 span,.grp2 a{display:inline-flex;align-items:center;padding:0 12px;font-size:12.5px;font-weight:500;text-decoration:none;color:#3d4955}.grp2 .on{background:#0b2d4a;color:#fff}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@container (max-width: 1000px){ .drw2{width:100%} .withd{margin-right:0} }
+
+</style>
+</helmet>
+<div class="app"><div class="shell"><a href="#main" class="skip">Skip to main content</a>
+  <nav class="rail" aria-label="SPOL modules">
+    <span class="logo" role="img" aria-label="SPOL">SPOL</span>
+    <a href="#" aria-label="Home"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg></a><a href="#" aria-label="Planning"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg></a><a href="#" aria-label="Assessment"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></a><a href="#" aria-label="Accreditation" aria-current="page"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M3 10l9-6 9 6M5 10v9M19 10v9M9 10v9M15 10v9M3 21h18"></path></svg></a><a href="#" aria-label="Reports"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><rect x="5" y="3" width="14" height="18" rx="2"></rect><path d="M9 8h6M9 12h6M9 16h4"></path></svg></a><a href="#" aria-label="Settings"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><circle cx="12" cy="12" r="3.5"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"></path></svg></a>
+  </nav>
+  <div class="main">
+    <header class="hdr">
+      <h1>Accreditation</h1>
+      <nav aria-label="Accreditation"><a href="V5.dc.html">Dashboard</a><a href="BS.dc.html" aria-current="page">All Accreditation</a><a href="V2.dc.html">Create Cycle</a><a href="L0.dc.html">Publish</a><a href="#">Document Repository</a></nav>
+      <span class="sp"></span>
+      <label class="srch hide-sm"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg><input type="search" placeholder="Search" aria-label="Search accreditation"></label>
+        <button type="button" class="pill hide-md" aria-label="Cycle 2024–2025, current. Change cycle">2024–2025 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M6 9l6 6 6-6"></path></svg></button>
+      <button type="button" class="icb" aria-label="Help and Ask SPOL"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><circle cx="12" cy="12" r="9"></circle><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"></path></svg></button>
+      <button type="button" class="icb" aria-label="Notifications"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8M10 20a2 2 0 0 0 4 0"></path></svg></button>
+      <button type="button" class="av" aria-label="{{aviName}}" aria-haspopup="true">{{avi}}</button>
+    </header>
+    <main id="main" tabindex="-1" class="body"><div class="{{wrapCls}}"><div class="sbh"><div><h2>Standards</h2><p>Compliance Certification 2024–2025 · SACSCOC-2018</p></div><span style="flex-grow: 1;"></span><div class="grp2" role="group" aria-label="View"><span class="on">Board</span><a href="W0.dc.html">List</a></div><sc-if value="{{isAdmin}}" hint-placeholder-val="{{true}}"><sc-if value="{{bulkOff}}" hint-placeholder-val="{{true}}"><button type="button" class="btn s" onClick="{{startBulk}}">Assign in bulk</button></sc-if></sc-if><a class="btn p" href="L0.dc.html">Open Publish</a></div><div class="sbbar"><span class="lbl2">Acting as</span><div class="who" role="group" aria-label="Acting as"><sc-for list="{{roles}}" as="r" hint-placeholder-count="6"><button type="button" aria-pressed="{{r.on}}" onClick="{{r.pick}}">{{r.t}}</button></sc-for></div><sc-if value="{{unitPick}}" hint-placeholder-val="{{false}}"><label class="meta">{{unitLbl}} <select class="usel" value="{{unitVal}}" onChange="{{setUnitP}}"><sc-for list="{{units}}" as="o" hint-placeholder-count="5"><option value="{{o.k}}">{{o.t}}</option></sc-for></select></label></sc-if></div><div class="tts" role="status"><span class="big">{{ttsLeft}}</span><span>{{ttsLine}}<br>{{ttsMsg}}</span><span style="flex-grow: 1;"></span><span class="{{ttsCls}}">{{ttsTag}}</span></div><div class="sbbar"><label class="srch2"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg><input type="search" placeholder="Find a standard, unit or section" aria-label="Find a standard, unit or section" value="{{q}}" onInput="{{setQ}}"></label><div class="grp" role="group" aria-label="Lanes"><button type="button" aria-pressed="{{gSec}}" onClick="{{setSec}}">By section</button><button type="button" aria-pressed="{{gUnit}}" onClick="{{setUnit}}">By planning unit</button><button type="button" aria-pressed="{{gNone}}" onClick="{{setNone}}">No lanes</button></div><span class="lbl2" style="margin-left: 8px;">Show</span><sc-for list="{{fs}}" as="q" hint-placeholder-count="5"><button type="button" class="qf" aria-pressed="{{q.on}}" onClick="{{q.set}}">{{q.t}} <span class="n">{{q.n}}</span></button></sc-for><span style="flex-grow: 1;"></span><button type="button" class="btn t" style="height: 30px; font-size: 12.5px;" onClick="{{toggleAll}}">{{collapseLabel}}</button></div><sc-if value="{{hasInsight}}" hint-placeholder-val="{{true}}"><div class="ins" role="status"><sc-if value="{{hasIA}}" hint-placeholder-val="{{true}}"><div class="row"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M12 3l10 18H2z"></path><path d="M12 10v4M12 17h.01"></path></svg><span><b>{{insight}}</b></span><span class="sp"></span><button type="button" class="btn s" style="height: 28px; font-size: 12px;" aria-disabled="{{rAD}}" onClick="{{rAGo}}">{{rAL}}</button></div></sc-if><sc-if value="{{hasIW}}" hint-placeholder-val="{{true}}"><div class="row"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M12 3l10 18H2z"></path><path d="M12 10v4M12 17h.01"></path></svg><span><b>{{insightW}}</b></span><span class="sp"></span><button type="button" class="btn s" style="height: 28px; font-size: 12px;" aria-disabled="{{rWD}}" onClick="{{rWGo}}">{{rWL}}</button></div></sc-if></div></sc-if><sc-if value="{{hasFlash}}" hint-placeholder-val="{{false}}"><div class="okb" role="status"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 12l5 5L20 7"></path></svg><span style="flex: 1 1 auto;">{{flash}}</span><sc-if value="{{canUndo}}" hint-placeholder-val="{{false}}"><button type="button" class="btn t" style="height: 26px; font-size: 12px;" onClick="{{undo}}">Undo</button></sc-if></div></sc-if><sc-if value="{{bulkOn}}" hint-placeholder-val="{{false}}"><div class="bulk" role="region" aria-label="Assign in bulk"><b>{{nPick}}</b><label>Writing unit <select onChange="{{setBU}}"><option value="">Keep</option><option value="MPC">Mission and Planning Committee</option><option value="GWG">Governance Working Group</option><option value="IET">Institutional Effectiveness Team</option><option value="FAW">Faculty Affairs Working Group</option><option value="RWG">Resources Working Group</option></select></label><label>Stage 1 due <input type="text" placeholder="e.g. 20 Oct" onInput="{{setBD}}" style="width: 110px;"></label><button type="button" class="btn p" aria-disabled="{{noPick}}" onClick="{{applyBulk}}">Apply</button><button type="button" class="btn t" onClick="{{endBulk}}">Cancel</button><sc-if value="{{hasBmsg}}" hint-placeholder-val="{{false}}"><span role="alert" style="color: #a1261a; width: 100%;">{{bmsg}}</span></sc-if></div></sc-if><div class="brd"><div class="cols" role="list" aria-label="Column health"><sc-for list="{{health}}" as="h" hint-placeholder-count="5"><div class="{{h.cls}}" role="listitem"><span class="t">{{h.t}}<span class="c">{{h.n}}</span></span><sc-if value="{{h.hasS}}" hint-placeholder-val="{{true}}"><span class="s">{{h.s}}</span></sc-if><span class="hl">{{h.due}}</span><span class="hl">{{h.line}}</span></div></sc-for></div><sc-for list="{{lanes}}" as="l" hint-placeholder-count="2"><div class="lane"><div class="lh"><button type="button" aria-expanded="{{l.open}}" onClick="{{l.toggle}}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" style="transform: rotate({{l.rot}}deg)"><path d="M6 9l6 6 6-6"></path></svg>{{l.label}}</button><sc-if value="{{l.hasSub}}" hint-placeholder-val="{{false}}"><span class="m">{{l.sub}}</span></sc-if><span class="m">{{l.meta}}</span><span class="pg" aria-hidden="true"><sc-for list="{{l.pg}}" as="p" hint-placeholder-count="2"><i class="{{p.cls}}"></i></sc-for></span><sc-if value="{{l.hasLate}}" hint-placeholder-val="{{false}}"><span class="late">{{l.late}}</span></sc-if></div><sc-if value="{{l.isOpen}}" hint-placeholder-val="{{true}}"><div class="lb"><sc-for list="{{l.cells}}" as="x" hint-placeholder-count="5"><div class="cell" role="group" aria-label="{{x.label}}"><sc-for list="{{x.cards}}" as="k" hint-placeholder-count="1"><div class="card" role="button" tabindex="0" data-c="{{k.c}}" aria-current="{{k.cur}}" aria-pressed="{{k.pressed}}" aria-label="{{k.label}}" onClick="{{k.open}}" onKeyDown="{{k.open}}"><span class="k"><sc-if value="{{k.bulk}}" hint-placeholder-val="{{false}}"><span class="{{k.tcls}}" aria-hidden="true">✓</span></sc-if>{{k.c}}</span><span class="n">{{k.n}}</span><span class="lz"><sc-if value="{{k.act}}" hint-placeholder-val="{{false}}"><span class="z mv">Your turn</span></sc-if><sc-if value="{{k.ret}}" hint-placeholder-val="{{false}}"><span class="z rt">Returned</span></sc-if><sc-if value="{{k.retH}}" hint-placeholder-val="{{false}}"><span class="z cm">Returned once</span></sc-if><sc-if value="{{k.chg}}" hint-placeholder-val="{{false}}"><span class="z rt">Changed after approval</span></sc-if><sc-if value="{{k.nr}}" hint-placeholder-val="{{false}}"><span class="z jd">No response</span></sc-if><sc-if value="{{k.hasEv}}" hint-placeholder-val="{{false}}"><span class="z ev">{{k.ev}}</span></sc-if><sc-if value="{{k.hasCm}}" hint-placeholder-val="{{false}}"><span class="z cm">{{k.cm}}</span></sc-if><sc-if value="{{k.noJd}}" hint-placeholder-val="{{false}}"><span class="z jd">No judgment</span></sc-if></span><span class="f"><span class="due">{{k.due}}</span><span class="{{k.ageCls}}">{{k.age}}</span><span class="u">{{k.u}}<span class="sr"> · {{k.uName}}</span></span></span></div></sc-for></div></sc-for></div></sc-if></div></sc-for><sc-if value="{{noLanes}}" hint-placeholder-val="{{false}}"><p class="emp">{{emptyLine}}</p></sc-if></div></div><sc-if value="{{dOpen}}" hint-placeholder-val="{{false}}"><aside class="drw2" role="dialog" aria-modal="false" aria-labelledby="dtt" onKeyDown="{{escD}}"><div class="dh"><div style="flex: 1 1 auto;"><h3 id="dtt">{{dTitle}}</h3><span class="meta">{{dUnit}}</span></div><button type="button" id="dclose" class="icb" aria-label="Close (Escape)" onClick="{{closeD}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div><div class="db"><div><h4>Where it is</h4><p style="margin: 4px 0 0; font-weight: 600;">{{dStatus}}</p><sc-if value="{{dHasDue}}" hint-placeholder-val="{{false}}"><span class="meta">{{dDue}}</span></sc-if></div><div class="chn" aria-label="Approval stages"><sc-for list="{{dchain}}" as="s" hint-placeholder-count="4"><div><span class="sd {{s.dot}}" aria-hidden="true"></span><span>{{s.t}}<span class="sr"> · {{s.sr}}</span><span class="meta">{{s.m}}</span></span></div></sc-for></div><sc-if value="{{dHasSig}}" hint-placeholder-val="{{false}}"><div><h4>Signals</h4><ul style="margin: 6px 0 0; padding-left: 18px;"><sc-for list="{{dSig}}" as="g" hint-placeholder-count="1"><li>{{g.t}}</li></sc-for></ul></div></sc-if><sc-if value="{{dHasHist}}" hint-placeholder-val="{{false}}"><div><h4>History</h4><ul style="margin: 6px 0 0; padding-left: 18px;"><sc-for list="{{dHist}}" as="g" hint-placeholder-count="1"><li>{{g.t}}</li></sc-for></ul></div></sc-if><sc-if value="{{canApp}}" hint-placeholder-val="{{false}}"><div class="fld"><label class="lbl" for="dn">Note · optional, sent with your decision</label><textarea id="dn" class="ctl" style="height: 56px; padding: 8px 10px;" onInput="{{setNote}}"></textarea></div></sc-if><sc-if value="{{hasSigLine}}" hint-placeholder-val="{{false}}"><p class="sigl" style="margin: 0;">{{sigLine}}</p></sc-if><div class="acts2"><sc-if value="{{canSub}}" hint-placeholder-val="{{false}}"><button type="button" class="btn p" onClick="{{submit}}">Submit for approval</button></sc-if><sc-if value="{{canApp}}" hint-placeholder-val="{{false}}"><button type="button" class="btn p" onClick="{{approve}}">{{appTo}}</button></sc-if><sc-if value="{{canRej}}" hint-placeholder-val="{{false}}"><button type="button" class="btn s" onClick="{{reject}}">{{rejTo}}</button></sc-if><sc-if value="{{hasUndo}}" hint-placeholder-val="{{false}}"><button type="button" class="btn s" onClick="{{dUndo}}">{{dUndoLbl}}</button></sc-if><sc-if value="{{canRemind}}" hint-placeholder-val="{{false}}"><button type="button" class="btn s" aria-disabled="{{remindDis}}" onClick="{{remindUnit}}">{{remindLbl}}</button></sc-if></div><sc-if value="{{notYours}}" hint-placeholder-val="{{true}}"><p class="meta" style="margin: 0;">{{waitLine}}</p></sc-if><div class="acts2"><a class="btn t" href="{{dL1}}">{{dL1t}}</a><sc-if value="{{dHasL2}}" hint-placeholder-val="{{true}}"><a class="btn t" href="V4.dc.html">Approval history</a></sc-if></div></div></aside></sc-if></main>
+    
+  </div>
+</div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1100}}'>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = Object.assign({ av: false, ver: false, rowMenu: -1 }, { day: 'start', role: 'ac', ru: 'RWG', mu: 'GWG', grp: 'sec', f: '', q: '', sel: '', note: '', mv: {}, asg: {}, pick: {}, rem: {}, bulk: false, bu: '', bd: '', bmsg: '', flash: '', fc: '', closed: {}, allShut: false }); }
+  renderVals(){
+    var self = this, st = this.state;
+    var base = {
+      avOpen: st.av, toggleAv: function(){ self.setState({ av: !st.av, ver: false, rowMenu: -1 }); },
+      verOpen: st.ver, toggleVer: function(){ self.setState({ ver: !st.ver, av: false, rowMenu: -1 }); }
+    };
+    
+    var COLS = [
+      { id: 'w', t: '1 · Writing', s: '', due: 'per standard', who: 'the writing units' },
+      { id: 'sub', t: '1 · Submitted', s: '', due: 'per standard', who: 'the unit managers' },
+      { id: 's2', t: '2 · Liaison review', s: 'Accreditation Liaison Office', due: '15 Sep', who: 'the Accreditation Liaison Office' },
+      { id: 's3', t: '3 · Steering committee', s: 'Accreditation Steering Committee', due: '30 Sep', who: 'the Accreditation Steering Committee' },
+      { id: 'ok', t: 'Approved', s: '', due: '', who: '' } ];
+    var UNITS = { MPC: ['Mission and Planning Committee', 'Dr. Linda Brooks'], GWG: ['Governance Working Group', 'Dr. Ken Ito'], IET: ['Institutional Effectiveness Team', 'Dr. Omar Haddad'], FAW: ['Faculty Affairs Working Group', 'Dr. Grace Liu'], RWG: ['Resources Working Group', 'Paul Mensah'] };
+    var SECS = { '1': 'Integrity', '2': 'Mission', '3': 'Governance and Administration', '4': 'Institutional Effectiveness', '5': 'Faculty', '6': 'Resources' };
+    var BASE = [
+      { c: '1.1', n: 'Integrity', u: 'MPC', col: 'ok', since: 3, d1: '1 Sep', cm: 1, ev: '', jd: 1, nr: 0, ra: 0, rh: '', chg: 0 },
+      { c: '2.1', n: 'Institutional Mission', u: 'MPC', col: 's3', since: 5, d1: '1 Sep', cm: 0, ev: '', jd: 1, nr: 0, ra: 0, rh: 'Rejected once at stage 2, on 22 Sep', chg: 0 },
+      { c: '3.1', n: 'Governing Board', u: 'GWG', col: 's3', since: 0, d1: '1 Sep', cm: 0, ev: '', jd: 1, nr: 0, ra: 0, rh: '', chg: 0 },
+      { c: '3.2', n: 'Board Oversight', u: 'GWG', col: 's3', since: 7, d1: '1 Sep', cm: 0, ev: '', jd: 1, nr: 0, ra: 0, rh: '', chg: 0 },
+      { c: '3.3', n: 'Administrative Staff', u: 'GWG', col: 'w', since: 0, d1: '1 Sep', cm: 0, ev: '', jd: 0, nr: 1, ra: 0, rh: '', chg: 0 },
+      { c: '4.1', n: 'Institutional Planning', u: 'MPC', col: 's3', since: 14, d1: '1 Sep', cm: 0, ev: '', jd: 1, nr: 0, ra: 0, rh: '', chg: 0 },
+      { c: '4.2', n: 'Assessment of Outcomes', u: 'IET', col: 'sub', since: 2, d1: '10 Sep', cm: 0, ev: '2 documents missing', jd: 1, nr: 0, ra: 0, rh: '', chg: 0 },
+      { c: '5.1', n: 'Faculty Qualifications', u: 'FAW', col: 'ok', since: 0, d1: '1 Sep', cm: 0, ev: '', jd: 1, nr: 0, ra: 0, rh: '', chg: 0 },
+      { c: '5.2', n: 'Faculty Evaluation', u: 'FAW', col: 's3', since: 4, d1: '1 Sep', cm: 1, ev: '', jd: 1, nr: 0, ra: 0, rh: '', chg: 0 },
+      { c: '6.1', n: 'Financial Resources', u: 'RWG', col: 's3', since: 3, d1: '1 Sep', cm: 0, ev: '', jd: 1, nr: 0, ra: 0, rh: '', chg: 0 },
+      { c: '6.2', n: 'Physical Resources', u: 'RWG', col: 's2', since: 8, d1: '1 Sep', cm: 0, ev: 'No documents', jd: 1, nr: 0, ra: 0, rh: '', chg: 0 },
+      { c: '6.3', n: 'Library and Learning Resources', u: 'RWG', col: 's3', since: 1, d1: '1 Sep', cm: 0, ev: '', jd: 1, nr: 0, ra: 0, rh: '', chg: 0 } ];
+    var DAYS = {
+      start: { today: 61, all: { col: 'w', since: 0, cm: 0, ev: '', jd: 1, nr: 0, ra: 0, rh: '', chg: 0 }, rows: {} },
+      sep22: { today: 265, rows: { '1.1': { col: 's2', since: 3, cm: 0 }, '2.1': { col: 'w', since: 0, ra: 1, rh: '' }, '3.1': { col: 'w', since: 0 }, '3.2': { col: 's2', since: 4 }, '4.1': { col: 's3', since: 0 }, '4.2': { col: 'w', since: 0 }, '5.1': { col: 's3', since: 2 }, '5.2': { col: 's2', since: 1, cm: 0 }, '6.1': { col: 'w', since: 0 }, '6.2': { col: 'sub', since: 1, ev: '' }, '6.3': { col: 's2', since: 0 } } },
+      oct6: { today: 279, rows: {} },
+      oct16: { today: 289, rows: { '1.1': { since: 13 }, '2.1': { col: 'ok', since: 6, chg: 1 }, '3.1': { col: 'ok', since: 7 }, '3.2': { col: 'ok', since: 8 }, '3.3': { since: 0 }, '4.1': { col: 'ok', since: 9 }, '4.2': { col: 's2', since: 8 }, '5.1': { since: 10 }, '5.2': { col: 'ok', since: 7 }, '6.1': { col: 'ok', since: 6 }, '6.2': { col: 's2', since: 2, ra: 1 }, '6.3': { col: 'ok', since: 5 } } } };
+    DAYS.sep22b = { today: 265, rows: Object.assign({}, DAYS.sep22.rows, { '2.1': { col: 'sub', since: 0, ra: 0, rh: 'Rejected once at stage 2, on 22 Sep' } }) };
+    var DY = DAYS[st.day || 'oct6'];
+    BASE = BASE.map(function(b){ return Object.assign({}, b, DY.all || {}, DY.rows[b.c] || {}); });
+    var MO = { Jan: 0, Feb: 31, Mar: 59, Apr: 90, May: 120, Jun: 151, Jul: 181, Aug: 212, Sep: 243, Oct: 273, Nov: 304, Dec: 334 }, MAXD = { Sep: 30, Oct: 31, Nov: 30, Dec: 31 }, TODAY = DY.today;
+    function doy(d){ var m = /^(\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)$/.exec(d || ''); return m ? MO[m[2]] + (+m[1]) : 0; }
+    function overdue(d){ var x = doy(d); return x ? Math.max(0, TODAY - x) : 0; }
+    function fmt(x){ var ks = ['Dec', 'Nov', 'Oct', 'Sep', 'Aug', 'Jul', 'Jun', 'May', 'Apr', 'Mar', 'Feb', 'Jan']; for (var i = 0; i < ks.length; i++) { if (x > MO[ks[i]]) return (x - MO[ks[i]]) + ' ' + ks[i]; } return ''; }
+    function dueOf(r){ return r.col === 'w' || r.col === 'sub' ? r.d1 : r.col === 's2' ? '15 Sep' : r.col === 's3' ? '30 Sep' : ''; }
+    var ru = st.ru || 'RWG', mu = st.mu || 'GWG';
+    var ROLES = { ac: { who: 'Alex Carter', d: 'source admin (coordinator): edits at any stage and sends reminders; approves only where they manage the stage\'s unit, which is none in this cycle' },
+      th: { who: 'Tracy Hall', d: 'writer · member of the Mission and Planning Committee and the Governance Working Group' },
+      wr: { who: 'A writer', d: 'writer · member of the ' + UNITS[ru][0] },
+      um: { who: 'A unit manager', d: UNITS[mu][1] + ', manager of the ' + UNITS[mu][0] + ': approves stage 1 for its standards, and can approve without a submit because the unit is the only one at that stage' },
+      ms: { who: 'Dr. Maria Santos', d: 'manager · Accreditation Liaison Office (stage 2 for every standard)' },
+      pn: { who: 'Priya Natarajan', d: 'manager · Accreditation Steering Committee (stage 3 for every standard)' } };
+    var role = st.role || 'ac', R = ROLES[role], mv = st.mv || {}, asg = st.asg || {}, pick = st.pick || {}, rem = st.rem || {};
+    var AVI = { ac: ['AC', 'Alex Carter'], th: ['TH', 'Tracy Hall'], wr: ['W', 'A writer'], um: [UNITS[mu][1].replace(/^Dr\. /, '').split(' ').map(function(x){ return x.charAt(0); }).join(''), UNITS[mu][1]], ms: ['MS', 'Dr. Maria Santos'], pn: ['PN', 'Priya Natarajan'] };
+    base.avi = AVI[role][0]; base.aviName = AVI[role][1] + ', account menu';
+    var me = role + (role === 'wr' ? ':' + ru : role === 'um' ? ':' + mu : '');
+    var ORDER = ['w', 'sub', 's2', 's3', 'ok'];
+    var rows = BASE.map(function(b){ var o = Object.assign({}, b, mv[b.c] || {}); if (asg[b.c]) { if (asg[b.c].u) o.u = asg[b.c].u; if (asg[b.c].d1) o.d1 = asg[b.c].d1; } o.due = dueOf(o);
+      o.held = o.col === 'w' ? overdue(o.d1) : o.col === 'ok' ? 0 : o.since; o.stale = o.col === 'w' ? o.held > 0 : (o.col !== 'ok' && o.since >= 7); o.late = o.col !== 'ok' && overdue(o.due) > 0; o.ready = o.col === 'ok' && !o.chg; return o; });
+    var TOTAL = rows.length;
+    function wroteBy(r){ return role === 'th' ? (r.u === 'MPC' || r.u === 'GWG') : role === 'wr' ? r.u === ru : false; }
+    function mine(r){ return role === 'th' || role === 'wr' ? wroteBy(r) : role === 'um' ? r.u === mu : role === 'ms' || role === 'pn'; }
+    function canAct(r){ return (wroteBy(r) && r.col === 'w') || (role === 'um' && r.u === mu && (r.col === 'sub' || r.col === 'w')) || (role === 'ms' && r.col === 's2') || (role === 'pn' && r.col === 's3'); }
+    function hasSig(r){ return !!(r.ev || r.cm || !r.jd || r.nr); }
+    var f = st.f || '', q = (st.q || '').toLowerCase();
+    function hay(r){ return (r.c + ' ' + r.n + ' ' + r.u + ' ' + UNITS[r.u][0] + ' ' + SECS[r.c.split('.')[0]]).toLowerCase(); }
+    function pass(r, fx){ if (q && hay(r).indexOf(q) < 0) return false; return !fx ? true : fx === 'mine' ? mine(r) : fx === 'wait' ? canAct(r) : fx === 'held' ? r.stale : fx === 'ret' ? !!(r.ra || r.rh) : fx === 'sig' ? hasSig(r) : fx === 'nr' ? r.col !== 'ok' : true; }
+    var shown = rows.filter(function(r){ return pass(r, f); });
+    var grp = st.grp || 'sec';
+    var laneDefs = grp === 'unit' ? Object.keys(UNITS).map(function(k){ return { id: k, label: UNITS[k][0], sub: 'Manager ' + UNITS[k][1], test: function(r){ return r.u === k; } }; })
+      : grp === 'none' ? [{ id: 'all', label: 'All standards', sub: '', test: function(){ return true; } }]
+      : Object.keys(SECS).map(function(k){ return { id: k, label: k + ' · ' + SECS[k], sub: '', test: function(r){ return r.c.split('.')[0] === k; } }; });
+    var sel = st.sel || '', bulk = !!st.bulk, closed = st.closed || {}, allShut = !!st.allShut;
+    function focusLater(id, sel2){ setTimeout(function(){ var el = id ? document.getElementById(id) : document.querySelector(sel2); if (el && el.focus) el.focus(); }, 40); }
+    function closeD(){ var c = sel; self.setState({ sel: '' }); focusLater('', '.card[data-c="' + c + '"]'); }
+    function cardOf(r){ var on = !!pick[r.c], act = canAct(r);
+      var sig = [r.ra ? 'returned' : '', r.chg ? 'changed after approval' : '', r.ev ? 'evidence: ' + r.ev : '', r.cm ? r.cm + ' open comment' : '', !r.jd ? 'no judgment' : '', r.nr ? 'no response yet' : ''].filter(Boolean).join(', ');
+      var age = r.col === 'ok' ? '' : r.col === 'w' ? (r.held ? r.held + ' d past due' : '') : ('held ' + r.since + ' d');
+      return { c: r.c, n: r.n, u: r.u, uName: UNITS[r.u][0], due: r.due ? ('Due ' + r.due) : (r.chg ? 'Approved · changed since' : 'Approved'), age: age, ageCls: r.stale ? 'age stale' : 'age', cur: sel === r.c ? 'true' : 'false', pressed: bulk ? (on ? 'true' : 'false') : null,
+        hasEv: !!r.ev, ev: r.ev, hasCm: !!r.cm, cm: 'Comments ' + r.cm, noJd: !r.jd, nr: !!r.nr, ret: !!r.ra, retH: !r.ra && !!r.rh, chg: !!r.chg, act: act, bulk: bulk, tcls: on ? 'tick' : 'tick off',
+        label: r.c + ' ' + r.n + ', ' + UNITS[r.u][0] + (r.due ? ', due ' + r.due : ', approved') + (age ? ', ' + age : '') + (act ? ', your turn' : '') + (sig ? ', ' + sig : '') + (bulk ? (on ? ', selected' : ', not selected') : ''),
+        open: function(e){ if (e && e.type === 'keydown') { if (e.key === 'Escape' && sel) { closeD(); return; } if (e.key !== 'Enter' && e.key !== ' ') return; if (e.preventDefault) e.preventDefault(); }
+          if (bulk) { var n = Object.assign({}, pick); if (n[r.c]) delete n[r.c]; else n[r.c] = 1; self.setState({ pick: n, bmsg: '' }); return; }
+          var ta = document.getElementById('dn'); if (ta) ta.value = ''; self.setState({ sel: r.c, note: '' }); focusLater('dclose'); } }; }
+    base.lanes = laneDefs.map(function(L){ var lr = shown.filter(L.test); var all = rows.filter(L.test); var nOk = all.filter(function(r){ return r.col === 'ok'; }).length, nSt = lr.filter(function(r){ return r.stale; }).length, isOpen = q ? true : allShut ? !!closed['o' + grp + L.id] : !closed[grp + L.id];
+      return { id: L.id, label: L.label, sub: L.sub, hasSub: !!L.sub, open: isOpen ? 'true' : 'false', isOpen: isOpen, rot: isOpen ? 0 : -90,
+        toggle: function(){ var n = Object.assign({}, closed); if (allShut) n['o' + grp + L.id] = !isOpen; else n[grp + L.id] = isOpen; self.setState({ closed: n }); },
+        meta: (f || q ? lr.length + ' of ' + all.length + ' shown' : all.length + (all.length === 1 ? ' standard' : ' standards')) + ' · ' + nOk + ' of ' + all.length + ' approved', late: nSt ? nSt + ' held too long' : '', hasLate: nSt > 0, empty: lr.length === 0,
+        pg: all.map(function(r){ return { cls: r.col === 'ok' ? 'f' : '' }; }),
+        cells: COLS.map(function(C){ return { id: C.id, cards: lr.filter(function(r){ return r.col === C.id; }).map(cardOf), label: L.label + ', ' + C.t }; }) }; }).filter(function(l){ return !l.empty || (!f && !q); });
+    var filtering = !!(f || q);
+    var nReady = rows.filter(function(r){ return r.ready; }).length;
+    var health = COLS.map(function(C){ var list = rows.filter(function(r){ return r.col === C.id; }), vis = shown.filter(function(r){ return r.col === C.id; });
+      var nSt = list.filter(function(r){ return r.stale; }).length, oldest = list.reduce(function(m, r){ return Math.max(m, r.held); }, 0), tot = list.reduce(function(s, r){ return s + r.held; }, 0);
+      var line = C.id === 'ok' ? ('Final-ready ' + nReady + ' of ' + TOTAL) : !list.length ? 'none waiting' : C.id === 'w' ? (nSt ? nSt + ' past stage 1 due · oldest ' + oldest + ' d late' : 'all on time') : ('oldest held ' + oldest + ' d · ' + nSt + ' held 7+ d');
+      return { id: C.id, t: C.t, s: C.s, n: filtering ? (vis.length + ' of ' + list.length) : String(list.length), line: line, hasS: !!C.s, tot: tot, cnt: list.length, nSt: nSt, oldest: oldest, cls: 'ch', due: C.due ? 'Due ' + C.due : '', who: C.who }; });
+    var appr = health.slice(1, 4), worst = appr.reduce(function(a, b){ return b.tot > a.tot ? b : a; });
+    if (worst.tot > 0) worst.cls = 'ch hot';
+    var WR = rows.filter(function(r){ return r.col === worst.id; }).sort(function(a, b){ return b.held - a.held; });
+    var LW = rows.filter(function(r){ return r.col === 'w' && r.stale; }).sort(function(a, b){ return b.held - a.held; });
+    var lwUnits = LW.map(function(r){ return r.u; }).filter(function(u, i, a){ return a.indexOf(u) === i; });
+    var nOpen = rows.filter(function(r){ return r.col !== 'ok'; }).length;
+    var recent = rows.filter(function(r){ return r.col === 'ok' && r.since <= 14; }).length, left = 349 - TODAY, remain = TOTAL - rows.filter(function(r){ return r.col === 'ok'; }).length;
+    var need = remain === 0 ? 0 : recent ? Math.ceil(remain * 14 / recent) : 999, finish = TODAY + need;
+    var none = remain === TOTAL;
+    var ttsMsg = none ? 'No standard approved yet.' : remain === 0 ? 'All ' + TOTAL + ' standards are approved.' : !recent ? 'No standard fully approved in the last 14 days.' : ('At the current pace, all approved by about ' + (finish > 365 ? 'the new year' : fmt(finish)) + '.');
+    var ttsCls = remain === 0 || need < left ? 'okk' : 'risk', ttsTag = none ? '' : remain === 0 ? 'Done' : need < left ? (left - need) + ' days to spare' : need === left ? 'No margin' : (need >= 999 ? 'Will not finish' : (need - left) + ' days late');
+    function remindKey(k, who, label){ var done = !!rem[k]; return { label: done ? 'Reminded today' : label, dis: done ? 'true' : 'false', go: function(){ if (done) return; var n = Object.assign({}, rem); n[k] = 1; self.setState({ rem: n, flash: 'Reminder sent to ' + who, fc: '' }); } }; }
+    var rA = remindKey('col' + worst.id, worst.who, 'Remind ' + worst.who), rW = remindKey('w' + lwUnits.join(','), lwUnits.length === 1 ? 'the ' + UNITS[lwUnits[0]][0] : lwUnits.length + ' writing units', lwUnits.length === 1 ? 'Remind the ' + UNITS[lwUnits[0]][0] : 'Remind ' + lwUnits.length + ' writing units');
+    var FL = role === 'ac' ? [['held', 'Held too long'], ['ret', 'Returned'], ['sig', 'Signals'], ['nr', 'Not yet approved']] : [['mine', 'Mine'], ['wait', 'Waiting on me'], ['held', 'Held too long'], ['ret', 'Returned'], ['sig', 'Signals']];
+    Object.assign(base, { health: health,
+      ttsLeft: left + ' days', ttsLine: 'to the 15 Dec 2026 submission · ' + (TOTAL - remain) + ' of ' + TOTAL + ' approved · ' + nReady + ' final-ready', ttsMsg: ttsMsg, ttsCls: ttsCls, ttsTag: ttsTag,
+      hasInsight: role === 'ac' && !bulk && (worst.tot > 0 || LW.length > 0), hasIA: worst.tot > 0, hasIW: LW.length > 0,
+      insight: worst.t.replace(/^\d · /, '') + ' holds ' + worst.cnt + ' of the ' + nOpen + ' open standards; ' + worst.nSt + (worst.nSt === 1 ? ' has' : ' have') + ' waited 7 days or more, the longest ' + (WR[0] ? WR[0].c + ' at ' + WR[0].held + ' days' : '') + '.',
+      insightW: 'Writing: ' + (LW.length === 1 ? LW[0].c + ' is ' + LW[0].held + ' days past its stage 1 due date (' + UNITS[LW[0].u][0] + ').' : LW.length + ' drafts are past their stage 1 due date, the oldest ' + (LW[0] ? LW[0].c + ' at ' + LW[0].held + ' days.' : '')),
+      rAL: rA.label, rAD: rA.dis, rAGo: rA.go, rWL: rW.label, rWD: rW.dis, rWGo: rW.go,
+      gSec: grp === 'sec' ? 'true' : 'false', gUnit: grp === 'unit' ? 'true' : 'false', gNone: grp === 'none' ? 'true' : 'false',
+      setSec: function(){ self.setState({ grp: 'sec' }); }, setUnit: function(){ self.setState({ grp: 'unit' }); }, setNone: function(){ self.setState({ grp: 'none' }); },
+      fs: FL.map(function(x){ var n = rows.filter(function(r){ return pass(r, x[0]); }).length; return { id: x[0], t: x[1], n: String(n), on: f === x[0] ? 'true' : 'false', set: function(){ self.setState({ f: f === x[0] ? '' : x[0] }); } }; }),
+      q: st.q || '', setQ: function(e){ self.setState({ q: e.target.value }); },
+      collapseLabel: allShut ? 'Expand all' : 'Collapse all', toggleAll: function(){ self.setState({ allShut: !allShut, closed: {} }); },
+      noLanes: base.lanes.length === 0, emptyLine: q ? ('No standard matches “' + st.q + '”' + (f ? ' with this filter' : '') + '.') : f === 'wait' ? ('Nothing is waiting on ' + (role === 'um' ? UNITS[mu][1] : role === 'wr' ? 'the ' + UNITS[ru][0] + '’s writers' : R.who) + ' right now.') : 'No standards match this filter.',
+      roles: Object.keys(ROLES).map(function(k){ return { t: ROLES[k].who, on: role === k ? 'true' : 'false', pick: function(){ self.setState({ role: k, sel: '', f: '', bulk: false, pick: {}, flash: '', fc: '', bmsg: '' }); } }; }),
+      roleLine: 'Acting as ' + (role === 'um' ? UNITS[mu][1] : R.who) + ': ' + R.d + '.',
+      unitPick: role === 'wr' || role === 'um', unitLbl: role === 'um' ? 'Manager of' : 'Member of',
+      units: Object.keys(UNITS).map(function(k){ return { k: k, t: UNITS[k][0] + (role === 'um' ? ' · ' + UNITS[k][1] : '') }; }), unitVal: role === 'um' ? mu : ru,
+      setUnitP: function(e){ var v = e.target.value; self.setState(role === 'um' ? { mu: v, sel: '', flash: '', fc: '' } : { ru: v, sel: '', flash: '', fc: '' }); },
+      isAdmin: role === 'ac', bulkOn: bulk, bulkOff: !bulk, startBulk: function(){ self.setState({ bulk: true, pick: {}, sel: '', bu: '', bd: '', bmsg: '' }); }, endBulk: function(){ self.setState({ bulk: false, pick: {}, bu: '', bd: '', bmsg: '' }); },
+      nPick: (function(){ var ks = Object.keys(pick), hid = ks.filter(function(c){ return !shown.some(function(r){ return r.c === c; }); }).length; return ks.length + ' selected' + (hid ? ' (' + hid + ' hidden by the filter or search)' : ''); })(),
+      noPick: Object.keys(pick).length === 0 ? 'true' : 'false', bmsg: st.bmsg || '', hasBmsg: !!st.bmsg,
+      setBU: function(e){ self.setState({ bu: e.target.value }); }, setBD: function(e){ self.setState({ bd: e.target.value.trim() }); },
+      applyBulk: function(){ var ks = Object.keys(pick); if (!ks.length) { self.setState({ bmsg: 'Tick at least one card first.' }); return; } if (!st.bu && !st.bd) { self.setState({ bmsg: 'Choose a writing unit or type a stage 1 due date.' }); return; }
+        var bd = st.bd; if (bd) { var m = /^(\d{1,2}) (sep|oct|nov|dec)$/i.exec(bd); var mon = m ? m[2].charAt(0).toUpperCase() + m[2].slice(1).toLowerCase() : ''; if (!m || +m[1] < 1 || +m[1] > MAXD[mon]) { self.setState({ bmsg: 'Type a stage 1 due date in this cycle as day and month, for example “20 Oct” (September to December).' }); return; } bd = (+m[1]) + ' ' + mon; }
+        var n = Object.assign({}, asg), nU = 0, skipU = 0, nDue = 0; ks.forEach(function(c){ var r = rows.filter(function(x){ return x.c === c; })[0]; var e = Object.assign({}, n[c] || {}); if (st.bu) { if (r.col === 'w') { e.u = st.bu; nU++; } else skipU++; } if (bd) { e.d1 = bd; if (r.col === 'w' || r.col === 'sub') nDue++; } n[c] = e; });
+        self.setState({ asg: n, bulk: false, pick: {}, bu: '', bd: '', bmsg: '', fc: '', flash: ks.length + (ks.length === 1 ? ' standard' : ' standards') + ' updated' + (st.bu ? ' · writing unit ' + UNITS[st.bu][0] + ' on ' + nU + (skipU ? ' (' + skipU + ' past Writing kept their unit)' : '') : '') + (bd ? ' · stage 1 due ' + bd : '') }); } });
+    var D = sel ? rows.filter(function(r){ return r.c === sel; })[0] : null;
+    function undoOf(c){ var e = mv[c]; if (!e || e.by !== me) return null; return function(){ var n = Object.assign({}, mv); if (e.prev) n[c] = e.prev; else delete n[c]; self.setState({ mv: n, fc: '', flash: c + ': ' + e.act + ' undone' }); }; }
+    if (D) {
+      var i = ORDER.indexOf(D.col), rejBy = D.ra ? (D.col === 'w' ? 2 : D.col === 's2' ? 3 : -1) : -1;
+      var stp = [ ['1 · Writing', UNITS[D.u][0] + ' writes and submits'], ['1 · Submitted', UNITS[D.u][1] + ' approves stage 1'], ['2 · Liaison review', 'Accreditation Liaison Office · Dr. Maria Santos'], ['3 · Steering committee', 'Accreditation Steering Committee · Priya Natarajan'] ];
+      base.dchain = stp.map(function(s, k){ var st2 = k === rejBy ? 'rej' : (D.col === 'ok' || k < i) ? 'ok' : k === i ? 'cur' : ''; return { t: s[0], m: s[1], dot: st2, sr: st2 === 'rej' ? 'rejected it' : st2 === 'ok' ? 'done' : st2 === 'cur' ? 'here now' : 'to come' }; });
+      var act = canAct(D);
+      function move(to, extra, verb, actName, email){ var n = Object.assign({}, mv); var prev = mv[D.c] ? Object.assign({}, mv[D.c]) : null; n[D.c] = Object.assign({}, n[D.c] || {}, { col: to, since: 0 }, extra || {}, { by: me, act: actName, prev: prev }); var ta = document.getElementById('dn'); var nt = ((ta && ta.value) || st.note || '').trim(); if (ta) ta.value = '';
+        self.setState({ mv: n, note: '', fc: D.c, flash: D.c + ' ' + verb + (nt ? ', with your note “' + nt + '”' : '') + ' · ' + email }); }
+      var STAT = { w: D.ra ? 'Rejected at stage 2 · back at stage 1' : 'Draft · stage 1', sub: 'Submitted · awaiting stage 1 approval', s2: D.ra ? 'Rejected at stage 3 · back at stage 2' : 'Awaiting stage 2', s3: 'Awaiting stage 3', ok: D.chg ? 'Approved · changed after approval' : 'Approved · 3 of 3 stages' };
+      var sigs = [D.ev ? ('Evidence: ' + D.ev) : '', D.cm ? (D.cm + ' open comment' + (D.cm > 1 ? 's' : '')) : '', D.nr ? 'No response written yet' : '', !D.jd ? 'No compliance judgment chosen' : ''].filter(Boolean);
+      var hist = [D.ra ? 'Returned by a rejection, now with this stage' : '', D.rh].filter(Boolean);
+      var single = D.col === 'w' && role === 'um';
+      var un = undoOf(D.c);
+      var dstart = (st.day === 'start');
+      Object.assign(base, { dL1: dstart ? 'V3.dc.html' : 'W0.dc.html', dL1t: dstart ? 'Planning units' : 'Open the standard', dHasL2: !dstart,
+        dOpen: true, dTitle: D.c + ' · ' + D.n, dUnit: 'Writing unit: ' + UNITS[D.u][0] + ' · manager ' + UNITS[D.u][1], dStatus: STAT[D.col],
+        dDue: D.due ? ('Due ' + D.due + (D.late ? ' · past due' : '') + (D.col === 'w' ? '' : ' · held ' + D.since + ' days at this stage')) : '', dHasDue: !!D.due,
+        dSig: sigs.map(function(t){ return { t: t }; }), dHasSig: sigs.length > 0, dHist: hist.map(function(t){ return { t: t }; }), dHasHist: hist.length > 0,
+        sigLine: sigs.length + (sigs.length === 1 ? ' signal' : ' signals') + ' open: ' + sigs.join('; ').toLowerCase(), hasSigLine: act && sigs.length > 0,
+        canSub: act && D.col === 'w' && role !== 'um', canApp: act && (D.col !== 'w' || single), canRej: act && (D.col === 's2' || D.col === 's3'),
+        notYours: !act && D.col !== 'ok', waitLine: 'Waiting on ' + (D.col === 'w' ? 'the ' + UNITS[D.u][0] : D.col === 'sub' ? UNITS[D.u][1] : D.col === 's2' ? 'the Accreditation Liaison Office' : 'the Accreditation Steering Committee') + '.',
+        canRemind: role === 'ac' && D.col !== 'ok', remindUnit: remindKey('c' + D.c + D.col, D.col === 'w' ? 'the ' + UNITS[D.u][0] : D.col === 'sub' ? UNITS[D.u][1] : D.col === 's2' ? 'the Accreditation Liaison Office' : 'the Accreditation Steering Committee', 'Remind').go, remindLbl: rem['c' + D.c + D.col] ? 'Reminded today' : 'Remind ' + (D.col === 'w' ? 'the writers' : D.col === 'sub' ? UNITS[D.u][1] : D.col === 's2' ? 'the Liaison Office' : 'the committee'), remindDis: rem['c' + D.c + D.col] ? 'true' : 'false',
+        hasUndo: !!un, dUndo: un || function(){}, dUndoLbl: un ? 'Undo your ' + mv[D.c].act : '',
+        submit: function(){ move('sub', {}, 'submitted at stage 1', 'submit', UNITS[D.u][1] + ' notified'); },
+        approve: function(){ if (single) { move('s2', { ra: 0 }, 'approved at stage 1 without a separate submit', 'approval', 'Accreditation Liaison Office notified'); return; }
+          move(ORDER[i + 1], { ra: 0 }, D.col === 's3' ? 'approved at stage 3: approved at all 3 stages' : 'approved at stage ' + (D.col === 'sub' ? 1 : 2), 'approval', D.col === 'sub' ? 'Accreditation Liaison Office notified' : D.col === 's2' ? 'Accreditation Steering Committee notified' : 'fully approved'); },
+        reject: function(){ move(D.col === 's2' ? 'w' : 's2', { ra: 1 }, D.col === 's2' ? 'rejected at stage 2: back at stage 1 with the ' + UNITS[D.u][0] : 'rejected at stage 3: back at stage 2 with the Accreditation Liaison Office', 'rejection', D.col === 's2' ? UNITS[D.u][0] + ' notified' : 'Accreditation Liaison Office notified'); },
+        rejTo: D.col === 's2' ? 'Reject · back to stage 1' : 'Reject · back to stage 2', appTo: single ? 'Approve without submit · to stage 2' : D.col === 'sub' ? 'Approve stage 1 · to stage 2' : D.col === 's2' ? 'Approve · to stage 3' : 'Approve · approved',
+        setNote: function(e){ self.setState({ note: e.target.value }); }, closeD: closeD, escD: function(e){ if (e && e.key === 'Escape') closeD(); } });
+    } else { Object.assign(base, { dOpen: false, dchain: [], dSig: [], dHist: [] }); }
+    var fu = st.fc ? undoOf(st.fc) : null;
+    Object.assign(base, { flash: st.flash || '', hasFlash: !!st.flash, canUndo: !!fu, undo: fu || function(){}, wrapCls: D ? 'sbw withd' : 'sbw' });
+
+    return base;
+  }
+}
+</script>
+</body>
+</html>
