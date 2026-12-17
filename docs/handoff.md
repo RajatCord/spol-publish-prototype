@@ -4,7 +4,7 @@ source: handoff.html
 format: markdown export of the HTML document; tables are pipe tables; the HTML remains the reference rendering
 ---
 
-Product specification · Publish workflow · v5 · 16 Dec 2026
+Product specification · Publish workflow · v5 · 17 Dec 2026
 
 # Publish: what it does and how it behaves
 
@@ -36,7 +36,7 @@ The functional specification for the polished Publish workflow, as prototyped. I
 #### Reference set
 
 1. **This page**: the functional specification.
-2. **Prototype** (interactive, 37 screens plus sizes, including the existing SPOL workflow before Publish): [live site](https://rajatcord.github.io/spol-publish-prototype/) · [canvas](../index.html).
+2. **Prototype** (interactive, 47 screens plus sizes, including the existing SPOL workflow before Publish): [live site](https://rajatcord.github.io/spol-publish-prototype/) · [canvas](../index.html).
 3. **Flows**, every path screen by screen: [flows](flows.html).
 4. **How AI readiness works**, the user-facing dossier that also ships as the in-product help panel: [dossier](dossier.html).
 5. **The readiness checks** (the thirteen free checks, one by one, with severity and the score) and **The AI checks** (the five AI checks, findings, decisions, cost): [readiness checks](readiness-checks.html) · [AI checks](ai-checks.html).
@@ -85,7 +85,7 @@ Publish starts where SPOL's existing accreditation workflow ends. The prototype 
 6. **Watch progress** (V5): the dashboard, All Accreditation by standard or by role, and the filters "pending my approval" and "assigned to me". Due dates are shown, never enforced, and nothing sends reminders on its own.
 7. **Publish** reads each selected standard's approval status. Spelling, links, attachments and the other readiness checks run only in Publish.
 
-### Redesigned: the standards board is the hub (B0–B3)
+### Redesigned: the standards board is the hub (BS–BX2)
 
 The redesign keeps every SPOL rule above and changes how people see and move the work. All Accreditation opens on a board of every standard in the cycle. Its columns are the source's approval stages: Writing, Submitted (awaiting the unit manager), each later stage, and Approved. Its lanes are the sections, or the planning units, or none. A card moves one stage at a time, only when the person whose turn it is acts.
 
@@ -121,6 +121,26 @@ Cards cannot be dragged: a drag would skip SPOL's rule that only the stage's uni
 | Awaiting stage n (n > 1) | Reject at stage n | Stage n−1 | Rejected from Publish by {sender}, with the compiled comment as the note and in the thread |
 | Approved at all stages | Undo the last stage's approval, then reject at that stage | The stage before the last (SACSCOC-2018: stage 2) | As above. New: SPOL today lets only the approver undo, so Publish needs this as a coordinator action |
 | Draft or submitted at stage 1 | None: stage 1 cannot reject | Stays at stage 1 | Remind instead |
+
+### How the prototype reads, start to finish
+
+The prototype follows one cycle of one accreditor (12 standards, 5 planning units, 3 approval stages) through four chapters. Each chapter opens on the standards board as it stands on that date. Within a chapter, each screen hands over to the next through a control the product will have; between chapters the date moves on, which the canvas shows as a new row. The "All Accreditation" link opens the board for the date of the screen it is on.
+
+| Chapter | Who acts | Screens | Hands over by |
+| --- | --- | --- | --- |
+| 1 · Set up the cycle | Coordinator (source admin) | V1 source · V2 plan the cycle · BS board on day one, every standard in Writing · B3 assign in bulk · V3 planning units on one standard | "Create cycle" at the end of V2 opens the board. Writing units carry over from the last cycle. |
+| 2 · Write | A writer, member of a writing unit | BW the writer's board, "Waiting on me", one standard returned from stage 2 · W0–W5 the standard page, edit, AI review and fix · BW2 the board after Submit | "Open the standard" in the board drawer. "Submit for approval" returns to the board with the card in Submitted and the stage 1 manager notified. |
+| 3 · Approve | Coordinator, then each stage's manager | B0 the coordinator's board with the bottleneck and reminders · B1 the stage 2 manager's "Waiting on me" · B2 approve or reject in the drawer · V4 approval history | Approve moves the card on one stage; reject moves it back one stage (from stage 2 that is Writing). The approval history (V4) opens from the drawer of 2.1. |
+| 4 · Publish | Coordinator | BP the board before publishing, approved and final-ready counts · Publish landing, steps 1–4, published · BX and BX2 the board after a send back | "Open Publish" on the board, shown to the coordinator. After "Send all back" in step 2, "See them on the board" opens BX; "Back to Publish" returns to step 2. |
+
+### When Publish sends standards back (BX, BX2)
+
+- Each standard goes back one approval stage, as Reject does. An approved standard goes to the stage before the last, as a reject at the last stage would; a standard still in approval goes back one stage (from stage 2 to Writing).
+- The card shows "Sent back from Publish" until someone acts on it, and the "Returned" filter includes it. The drawer lists the Publish findings under Signals until the standard is approved again, and the send back, with who sent it and when, under History, after any earlier rejection. Once the standard is approved again, the mark and the findings leave the card; History keeps the send back.
+- For the writers of a standard sent back to Writing, it appears under "Waiting on me" with "Your turn"; they fix and submit as for any other draft.
+- A send back gives each standard a new due date at its stage (in the prototype, 24 Oct for stage 2, 30 Oct for stage 3 and 30 Oct for Writing, including a standard that stage 2 then rejects to the writers). Without one, a returned card shows as past due from the start. Who sets it and the default are to confirm.
+- The pace forecast counts approvals made in the last 14 days, including approvals a send back later undid, so a send back does not read as a stalled cycle; the time strip says how many were sent back that day. To confirm.
+- Standards left out of the draft come back into Publish when they are approved again; Publish marks its readiness run out of date until it runs again.
 
 ## Rules that apply everywhere
 
@@ -541,6 +561,7 @@ Westmoor University; source SACSCOC-2018; template "Compliance Certification"; c
 
 | Date | Change |
 | --- | --- |
+| 17 Dec 2026 | Prototype read as four chapters (set up, write, approve, publish), each opening on the board for its date, with the handovers between them. New boards BX and BX2: the board after Publish sends standards back, for the coordinator and for the writers. The writer's standards tree lists all six sections. |
 | 16 Dec 2026 | Standards board, second iteration: time to submission at the current pace, days held per card, bottleneck by time held, final-ready count and “changed after approval” on Approved, writer and unit-manager roles by unit, approve without submit, undo per card by its actor, bulk unit change limited to Writing, search by unit and section. |
 | 16 Dec 2026 | Redesigned accreditation workflow: the standards board with swimlanes (boards B0–B3) as the hub, with column health, readiness signals on cards, acting from a drawer and bulk assignment, on top of SPOL's unchanged approval rules. |
 | 16 Dec 2026 | Aligned with SPOL's existing accreditation workflow, read from the v6 code and database: work assigned to planning units, the source's ordered approval stages (stage 1 approved by its unit manager; reject goes back one stage), send back as one stage back, check-out and versions, the three text slots, typed signer names, open comments only. New section Before Publish with boards V1–V5; status and send-back mapping tables; changed after approval as a final blocker. |
