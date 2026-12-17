@@ -231,9 +231,9 @@ class Component extends DCLogic {
       { n: '3', name: 'Governance and Administration', items: [{ c: '3.1', n: 'Governing Board', s: 'ok' }, { c: '3.2', n: 'Board Oversight', s: 'ok' }, { c: '3.3', n: 'Administrative Staff', s: 'todo' }] },
       { n: '4', name: 'Institutional Effectiveness', items: [{ c: '4.1', n: 'Institutional Planning', s: 'ok' }, { c: '4.2', n: 'Assessment of Outcomes', s: 'rev' }] },
       { n: '5', name: 'Faculty', items: [{ c: '5.1', n: 'Faculty Qualifications', s: 'ok' }, { c: '5.2', n: 'Faculty Evaluation', s: 'ok' }] },
-      { n: '6', name: 'Resources', items: [{ c: '6.1', n: 'Financial Resources', s: 'ok' }, { c: '6.2', n: 'Physical Resources', s: 'rej' }, { c: '6.3', n: 'Library and Learning Resources', s: 'ok' }] }
+      { n: '6', name: 'Resources', items: [{ c: '6.1', n: 'Financial Resources', s: 'ok' }, { c: '6.2', n: 'Physical Resources', s: 'rev' }, { c: '6.3', n: 'Library and Learning Resources', s: 'ok' }] }
     ];
-    var STATUS = { ok: ['Approved · 3 of 3 stages', ''], chg: ['Approved · changed after approval', 'warn'], rev: ['Awaiting stage 2', 'warn'], rej: ['Rejected at stage 3 · back at stage 2', 'warn'], todo: ['Draft · stage 1', 'todo'] };
+    var STATUS = { ok: ['Approved · 3 of 3 stages', ''], chg: ['Approved · changed after approval', 'warn'], rev: ['Awaiting stage 2', 'warn'], rej: ['Sent back at stage 3 · with the writers', 'warn'], todo: ['Draft · stage 1', 'todo'] };
     function apr(s){ return s === 'ok' || s === 'chg'; }
     var sel = st.sel || {}, open = st.open || {};
     function isSel(c){ return sel[c] !== false; }
